@@ -43,6 +43,7 @@ model User {
   id            String    @id @default(cuid())
   email         String    @unique
   passwordHash  String
+  name          String?
   role          Role       @default(VIEWER)
   accounts      Account[]
   sessions      Session[]
@@ -112,11 +113,25 @@ model AuditLog {
   action     String
   ipAddress  String?
   userAgent  String?
+  metadata   Json?
   timestamp  DateTime  @default(now())
 
   @@index([userId])
   @@index([timestamp])
   @@map("audit_logs")
+}
+
+model VideoThumbnail {
+  id        String   @id @default(cuid())
+  videoId   String   @unique
+  filename  String
+  filePath  String
+  mimeType  String?
+  size      Int?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("video_thumbnails")
 }
 
 enum Role {

@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { signIn } from 'next-auth/react';
 import { useRouter } from 'next/navigation';
+import { AUTHENTICATION_DISABLED_MESSAGE, AUTHENTICATION_ENABLED } from '@/lib/auth-status';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -17,6 +18,17 @@ export default function LoginPage() {
       document.documentElement.classList.add('dark');
     }
   }, []);
+
+  if (!AUTHENTICATION_ENABLED) {
+    return (
+      <div className="flex-1 flex items-center justify-center">
+        <div className="w-full max-w-md text-center">
+          <h1 className="font-display-lg text-display-lg text-primary mb-2">CTV ARCHIVE</h1>
+          <p className="font-body-sm text-body-sm text-on-surface-variant">{AUTHENTICATION_DISABLED_MESSAGE}</p>
+        </div>
+      </div>
+    );
+  }
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -96,11 +108,6 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <div className="mt-6 text-center">
-            <p className="font-body-sm text-body-sm text-on-surface-variant">
-              Use any seeded account to sign in.
-            </p>
-          </div>
         </div>
       </div>
     </div>

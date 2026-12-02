@@ -1,6 +1,7 @@
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
 import { redirect } from 'next/navigation';
+import { isLocalDevelopmentAuthBypass } from '@/lib/local-development-auth';
 import Header from '@/components/layout/Header';
 import Sidebar from '@/components/layout/Sidebar';
 import EventCardStripWrapper from '@/components/media/EventCardStripWrapper';
@@ -9,7 +10,7 @@ import DashboardFilters from '@/components/dashboard/DashboardFilters';
 export default async function DashboardPage() {
   const session = await getServerSession(authOptions);
 
-  if (!session) {
+  if (!session && !isLocalDevelopmentAuthBypass()) {
     redirect('/login');
   }
 

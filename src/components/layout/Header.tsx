@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useSession } from 'next-auth/react';
 import { canIngestEvent, canAccessAdmin } from '@/lib/rbac';
 import MobileDrawer from './MobileDrawer';
@@ -11,6 +12,7 @@ export default function Header() {
   const { data: session } = useSession();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [isDark, setIsDark] = useState(false);
+  const [logoUrl, setLogoUrl] = useState<string | null>(null);
 
   useEffect(() => {
     const stored = typeof window !== 'undefined' ? localStorage.getItem('ctv-theme') : null;
@@ -18,6 +20,19 @@ export default function Header() {
       setIsDark(true);
       document.documentElement.classList.add('dark');
     }
+  }, []);
+
+  useEffect(() => {
+    fetch('/api/admin/branding')
+      .then((res) => res.json())
+      .then((data) => {
+        if (data?.branding?.logo_url) {
+          setLogoUrl(data.branding.logo_url);
+        }
+      })
+      .catch(() => {
+        // fallback to default logo
+      });
   }, []);
 
   const toggleTheme = () => {
@@ -56,9 +71,14 @@ export default function Header() {
           </button>
 
           <Link href="/dashboard" className="flex items-center" aria-label="CTV Archive home">
-            <h1 className="text-headline-md font-headline-md font-bold text-secondary">
-              CTV <span className="text-primary font-headline-md text-headline-md">ARCHIVE</span>
-            </h1>
+            <Image
+              src={logoUrl || '/img/ctvlogosvg.svg'}
+              alt="CTV Archive"
+              width={180}
+              height={50}
+              priority
+              className="h-10 w-auto"
+            />
           </Link>
 
           <nav className="hidden md:flex gap-4 ml-8" aria-label="Primary">
@@ -97,7 +117,7 @@ export default function Header() {
 
           {canIngest && (
             <Link
-              href="/dashboard"
+              href="/ingest-event"
               className="bg-primary text-on-primary font-label-caps text-label-caps px-4 py-2 rounded-DEFAULT hover:opacity-90 transition-opacity inline-flex items-center gap-2"
             >
               <Icon name="upload" size={18} />

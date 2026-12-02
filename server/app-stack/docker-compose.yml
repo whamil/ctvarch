@@ -1,0 +1,40 @@
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: ctv-jellyfin
+    environment:
+      - PUID=501
+      - PGID=20
+      - TZ=Asia/Manila
+    volumes:
+      - ./jellyfin/config:/config
+      - ./jellyfin/cache:/cache
+      - ../upload:/media:ro
+    ports:
+      - "8096:8096"
+      - "8920:8920"
+    restart: unless-stopped
+    networks:
+      - ctv-network
+    depends_on:
+      - minio
+
+  minio:
+    image: minio/minio:latest
+    container_name: ctv-minio
+    command: server /data --console-address ":9001"
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    volumes:
+      - ./minio/data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    restart: unless-stopped
+    networks:
+      - ctv-network
+
+networks:
+  ctv-network:
+    driver: bridge

@@ -25,6 +25,9 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'CTV Archive',
   description: 'High-performance broadcast media archival platform',
+  icons: {
+    icon: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({
@@ -34,6 +37,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${hankenGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}>
+      <head>
+        <title>CTV Archive</title>
+      </head>
       <body className="bg-background text-on-background font-body-lg min-h-screen flex flex-col antialiased">
         <AuthProvider>
           {children}

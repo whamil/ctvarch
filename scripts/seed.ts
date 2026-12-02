@@ -1,6 +1,9 @@
 import { PrismaClient } from '@prisma/client';
 import bcrypt from 'bcryptjs';
 import { Role, EventStatus } from '@prisma/client';
+import { config } from 'dotenv';
+
+config({ path: '.env.local' });
 
 const prisma = new PrismaClient();
 
@@ -9,6 +12,12 @@ const MOCK_USERS = [
   { email: 'editor@ctvarchive.local', name: 'Editor User', role: Role.EDITOR },
   { email: 'viewer@ctvarchive.local', name: 'Viewer User', role: Role.VIEWER },
 ];
+
+const MOCK_PASSWORDS: Record<string, string> = {
+  'admin@ctvarchive.local': 'Asdfasdf123',
+  'editor@ctvarchive.local': 'Asdfasdf123',
+  'viewer@ctvarchive.local': 'Asdfasdf123',
+};
 
 const MOCK_EVENTS = [
   {
@@ -141,10 +150,11 @@ const MOCK_AUDIT_ACTIONS = [
 async function main() {
   console.log('Seeding database...');
 
-  const hashedPassword = await bcrypt.hash('password123', 12);
-
   const users = [];
   for (const mockUser of MOCK_USERS) {
+    const password = MOCK_PASSWORDS[mockUser.email] || 'password123';
+    const hashedPassword = await bcrypt.hash(password, 12);
+
     const user = await prisma.user.upsert({
       where: { email: mockUser.email },
       update: {},
@@ -213,9 +223,10 @@ async function main() {
   }
 
   console.log('Seeding completed.');
-  console.log('Admin: admin@ctvarchive.local / password123');
-  console.log('Editor: editor@ctvarchive.local / password123');
-  console.log('Viewer: viewer@ctvarchive.local / password123');
+  for (const mockUser of MOCK_USERS) {
+    const password = MOCK_PASSWORDS[mockUser.email] || 'password123';
+    console.log(`${mockUser.role}: ${mockUser.email} / ${password}`);
+  }
 }
 
 main()

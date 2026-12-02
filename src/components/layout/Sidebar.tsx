@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { signOut, useSession } from 'next-auth/react';
 import Icon from '@/components/ui/Icon';
 
@@ -10,10 +10,12 @@ export default function Sidebar() {
   const { data: session } = useSession();
   const [activeNav, setActiveNav] = useState('Latest');
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const currentYear = searchParams.get('year') || '2026';
 
   const navItems = [
     { name: 'Latest', icon: 'history', href: '/dashboard' },
-    { name: 'Upcoming', icon: 'event_upcoming', href: '/dashboard' },
+    { name: 'Upcoming', icon: 'event_upcoming', href: '/dashboard?focus=upcoming' },
     { name: 'Featured', icon: 'star', href: '/dashboard' },
     { name: 'Year', icon: 'calendar_today', href: '/dashboard' },
     { name: 'Projects', icon: 'assignment', href: '/projects' },
@@ -52,20 +54,53 @@ export default function Sidebar() {
           ))}
         </ul>
       </nav>
+
+      <div className="px-container-padding mt-6">
+        <div className="border border-outline-variant rounded-lg bg-surface-container-low p-3">
+          <h3 className="font-label-caps text-label-caps text-primary mb-2">TOOLS</h3>
+          <ul className="flex flex-col gap-1">
+            <li>
+              <Link
+                href="/tools/video-converter"
+                className="flex items-center gap-2 px-2 py-1.5 rounded transition-colors text-on-surface-variant hover:bg-surface-container hover:text-primary"
+              >
+                <span className="font-body-sm text-body-sm">Video Converter</span>
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/tools/url-downloader"
+                className="flex items-center gap-2 px-2 py-1.5 rounded transition-colors text-on-surface-variant hover:bg-surface-container hover:text-primary"
+              >
+                <span className="font-body-sm text-body-sm">URL Downloader</span>
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </div>
+
       <div className="mt-auto px-container-padding">
         <div className="bg-surface-container-low p-4 rounded-lg border border-outline-variant">
           <h3 className="font-label-caps text-label-caps mb-2 border-b border-outline-variant pb-1">YEAR</h3>
           <div className="grid grid-cols-2 gap-2 mt-2" role="list" aria-label="Filter by year">
-            {years.map((year) => (
-              <button
-                key={year}
-                onClick={() => router.push(`/dashboard?year=${year}`)}
-                className="font-body-sm text-body-sm text-on-surface-variant hover:text-primary text-left px-2 py-1 rounded transition-colors"
-                aria-label={`Filter by year ${year}`}
-              >
-                {year}
-              </button>
-            ))}
+            {years.map((year) => {
+              const isActive = String(year) === currentYear;
+              return (
+                <button
+                  key={year}
+                  onClick={() => router.push(`/dashboard?year=${year}`)}
+                  className={`font-body-sm text-body-sm text-left px-2 py-1 rounded transition-colors ${
+                    isActive
+                      ? 'text-primary font-bold bg-surface-container'
+                      : 'text-on-surface-variant hover:text-primary hover:bg-surface-container-low'
+                  }`}
+                  aria-label={`Filter by year ${year}`}
+                  aria-pressed={isActive}
+                >
+                  {year}
+                </button>
+              );
+            })}
           </div>
         </div>
       </div>

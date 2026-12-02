@@ -38,6 +38,7 @@ export const authOptions: NextAuthOptions = {
         try {
           const user = await prisma.user.findUnique({
             where: { email: credentials.email },
+            select: { id: true, email: true, passwordHash: true, role: true },
           });
 
           if (!user) {

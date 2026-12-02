@@ -25,6 +25,18 @@ function getFiltersFromSearchParams(searchParams: URLSearchParams): Record<strin
   if (!filters.Year) {
     filters.Year = '2026';
   }
+  const date = searchParams.get('date');
+  if (date) {
+    filters.date = date;
+  }
+  const dateRangeStart = searchParams.get('dateRangeStart');
+  if (dateRangeStart) {
+    filters.dateRangeStart = dateRangeStart;
+  }
+  const dateRangeEnd = searchParams.get('dateRangeEnd');
+  if (dateRangeEnd) {
+    filters.dateRangeEnd = dateRangeEnd;
+  }
   return filters;
 }
 
@@ -48,9 +60,9 @@ export default function DashboardFilters() {
 
   useEffect(() => {
     if (ingestStatus?.status === 'ingested') {
-      window.location.reload();
+      router.refresh();
     }
-  }, [ingestStatus]);
+  }, [ingestStatus, router]);
 
   useEffect(() => {
     if (isInternalUpdate.current) {
@@ -104,6 +116,16 @@ export default function DashboardFilters() {
     setSearchQuery('');
   }, []);
 
+  const handleClearDateFilter = useCallback(() => {
+    setFilters((prev) => {
+      const next = { ...prev };
+      delete next.date;
+      delete next.dateRangeStart;
+      delete next.dateRangeEnd;
+      return next;
+    });
+  }, []);
+
   return (
     <>
       <FilterBar
@@ -113,6 +135,21 @@ export default function DashboardFilters() {
         searchQuery={searchQuery}
         onSearchChange={handleSearchChange}
       />
+      {(filters.date || filters.dateRangeStart || filters.dateRangeEnd) && (
+        <div className="flex items-center gap-2 mt-3">
+          <span className="font-label-caps text-label-caps text-on-surface-variant">
+            {filters.date
+              ? `Date: ${filters.date}`
+              : `Date Range: ${filters.dateRangeStart} - ${filters.dateRangeEnd}`}
+          </span>
+          <button
+            onClick={handleClearDateFilter}
+            className="font-label-caps text-label-caps text-error hover:text-error/80 transition-colors"
+          >
+            Clear date filter
+          </button>
+        </div>
+      )}
       <MediaGrid filters={filters} searchQuery={searchQuery} />
     </>
   );
