@@ -46,3 +46,39 @@ next-env.d.ts
 # ide
 .idea
 .vscode
+
+# playwright
+.playwright-browsers/
+.playwright-venv/
+.playwright-mcp/
+
+# claude skills (global config, not repo-specific)
+.claude/skills/
+.github/skills/
+
+# backups & temp
+.backup/
+.dsh/
+
+# media & uploads (test data)
+screenshots/
+upload/
+server/upload/
+img/
+homepage.png
+screen.png
+code.html
+
+# projectlist (generated/intermediate data)
+projectlist/
+
+# skills & experiments
+nothing-design-skill/
+
+# one-time migration scripts (keep seed.ts and verify_thumbnail_flow.py)
+scripts/*
+!scripts/seed.ts
+!scripts/verify_thumbnail_flow.py
+
+# minio data
+server/app-stack/minio/data/
