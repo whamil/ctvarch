@@ -8,13 +8,13 @@ config({ path: '.env.local' });
 const prisma = new PrismaClient();
 
 const MOCK_USERS = [
-  { email: 'admin@ctvarchive.local', name: 'Admin User', role: Role.ADMIN },
+  { email: 'admin@ctvinc.events', name: 'Admin User', role: Role.ADMIN },
   { email: 'editor@ctvarchive.local', name: 'Editor User', role: Role.EDITOR },
   { email: 'viewer@ctvarchive.local', name: 'Viewer User', role: Role.VIEWER },
 ];
 
 const MOCK_PASSWORDS: Record<string, string> = {
-  'admin@ctvarchive.local': 'Asdfasdf123',
+  'admin@ctvinc.events': 'Asdfasdf123',
   'editor@ctvarchive.local': 'Asdfasdf123',
   'viewer@ctvarchive.local': 'Asdfasdf123',
 };
