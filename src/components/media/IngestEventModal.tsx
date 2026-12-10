@@ -447,7 +447,21 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
                   }}
                   onTimeUpdate={() => {
                     if (thumbVideoRef.current) {
-                      setThumbCurrentTime(thumbVideoRef.current.currentTime || 0);
+                      const video = thumbVideoRef.current;
+                      setThumbCurrentTime(video.currentTime || 0);
+                      // Real-time thumbnail preview of the current frame
+                      if (video.videoWidth && video.videoHeight) {
+                        const width = 640;
+                        const height = Math.round((video.videoHeight / video.videoWidth) * width);
+                        const canvas = document.createElement('canvas');
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        if (ctx) {
+                          ctx.drawImage(video, 0, 0, width, height);
+                          setThumbCanvasUrl(canvas.toDataURL('image/jpeg', 0.9));
+                        }
+                      }
                     }
                   }}
                 >
