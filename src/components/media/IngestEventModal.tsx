@@ -150,8 +150,10 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
       const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
       const blob = dataUrlToBlob(dataUrl);
 
-      const thumbHandle = await (window as any).showSaveFilePicker({
-        suggestedName: `thumbnail-${project?.id || 'project'}-${Date.now()}.jpg`,
+const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
+            const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.jpg`;
+            const thumbHandle = await (window as any).showSaveFilePicker({
+              suggestedName: thumbFilename,
         types: [
           {
             description: 'Image Files',
@@ -290,10 +292,12 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
   }, [thumbVideoUrl, thumbReady, project, onSave, thumbVideoFile]);
 
   const handleThumbDownload = useCallback(() => {
+    const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
+    const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.png`;
     if (!thumbCanvasUrl) return;
     const link = document.createElement('a');
     link.href = thumbCanvasUrl;
-    link.download = `thumbnail-${project?.id || 'project'}-${Date.now()}.png`;
+    link.download = thumbFilename;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
