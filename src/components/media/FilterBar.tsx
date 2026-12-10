@@ -41,9 +41,10 @@ interface FilterBarProps {
   onClear?: () => void;
   searchQuery?: string;
   onSearchChange?: (value: string) => void;
+  clientOptions?: string[];
 }
 
-export default function FilterBar({ selected = {}, onFilterChange, onClear, searchQuery = '', onSearchChange }: FilterBarProps) {
+export default function FilterBar({ selected = {}, onFilterChange, onClear, searchQuery = '', onSearchChange, clientOptions = [] }: FilterBarProps) {
   const [activeFilter, setActiveFilter] = useState<string | null>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -75,7 +76,7 @@ export default function FilterBar({ selected = {}, onFilterChange, onClear, sear
       return;
     }
 
-    const options = OPTIONS[filterName] ?? [];
+    const options = filterName === 'Client' ? clientOptions : (OPTIONS[filterName] ?? []);
     if (e.key === 'ArrowDown') {
       e.preventDefault();
       const nextIndex = index + 1;
@@ -174,7 +175,7 @@ export default function FilterBar({ selected = {}, onFilterChange, onClear, sear
                       <span>Any</span>
                       {!selected[filter] && <Icon name="check" size={18} />}
                     </li>
-                    {OPTIONS[filter]?.map((option, index) => (
+                    {(filter === 'Client' ? clientOptions : OPTIONS[filter])?.map((option, index) => (
                       <li
                         key={option}
                         role="option"

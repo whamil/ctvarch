@@ -56,8 +56,18 @@ export default function DashboardFilters() {
   const searchParams = useSearchParams();
   const [filters, setFilters] = useState<Record<string, string>>(() => getFiltersFromSearchParams(searchParams));
   const [searchQuery, setSearchQuery] = useState(() => searchParams.get('client') || '');
+  const [clientOptions, setClientOptions] = useState<string[]>([]);
   const isInternalUpdate = useRef(false);
   const { status: ingestStatus } = useIngest2027();
+
+  useEffect(() => {
+    fetch('/api/clients')
+      .then((res) => res.json())
+      .then((data) => {
+        if (Array.isArray(data?.clients)) setClientOptions(data.clients);
+      })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     if (ingestStatus?.status === 'ingested') {
@@ -135,6 +145,7 @@ export default function DashboardFilters() {
         onClear={handleClearFilters}
         searchQuery={searchQuery}
         onSearchChange={handleSearchChange}
+        clientOptions={clientOptions}
       />
       {(filters.date || filters.dateRangeStart || filters.dateRangeEnd) && (
         <div className="flex items-center gap-2 mt-3">
