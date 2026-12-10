@@ -4,6 +4,14 @@ import path from 'path';
 import { existsSync } from 'fs';
 
 export const dynamic = 'force-dynamic';
+export const maxDuration = 300;
+export const config = {
+  api: {
+    bodyParser: {
+      sizeLimit: '100mb',
+    },
+  },
+};
 
 const TRANSCODE_DIR = path.join(process.cwd(), 'upload', 'transcoded');
 
