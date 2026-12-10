@@ -67,6 +67,8 @@ export default function EditProjectModal({ project, onClose, onSave }: EditProje
     setReplaceThumbCanvasUrl(null);
     setReplacingVideo(true);
   }, [project, revokeReplaceObjectUrl]);
+
+  const handleReplaceVideo = useCallback(async () => {
     try {
       const [fileHandle] = await (window as any).showOpenFilePicker({
         types: [
