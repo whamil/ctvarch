@@ -33,7 +33,9 @@ export async function GET(request: NextRequest) {
 export async function POST(request: NextRequest) {
   try {
     ensureTranscodeDir();
-    const formData = await request.formData();
+    const formData = await request.formData().catch((e) => {
+      throw new Error(`Failed to parse upload: ${e instanceof Error ? e.message : String(e)}`);
+    });
     const file = formData.get('file') as File | null;
     const preset = (formData.get('preset') as string) || 'Fast 1080p30';
 
@@ -72,7 +74,7 @@ export async function POST(request: NextRequest) {
   }
 }
 
-function startTranscode(taskId: string, inputPath: string, outputPath: string, preset: string) {
+function startTranscode(taskId: string, inputPath: string, outputPath: string, _preset: string) {
   const taskPath = path.join(TRANSCODE_DIR, `${taskId}.json`);
 
   function updateTask(patch: Record<string, any>) {
@@ -87,46 +89,60 @@ function startTranscode(taskId: string, inputPath: string, outputPath: string, p
 
   updateTask({ status: 'processing' });
 
+  // Resolve ffmpeg binary (Homebrew on macOS may not be on PATH).
+  const ffmpegBin = ['/opt/homebrew/bin/ffmpeg', '/usr/local/bin/ffmpeg', '/usr/bin/ffmpeg', 'ffmpeg']
+    .find((c) => (c.includes('/') ? existsSync(c) : true)) || 'ffmpeg';
+
   const args = [
+    '-y',
     '-i', inputPath,
-    '--preset', preset,
-    '-o', outputPath,
-    '-v', '1',
+    '-vf', 'scale=-2:1080',
+    '-c:v', 'libx264',
+    '-preset', 'fast',
+    '-crf', '23',
+    '-c:a', 'aac',
+    '-b:a', '128k',
+    '-movflags', '+faststart',
+    outputPath,
   ];
 
-  const hb = spawn('HandBrakeCLI', args, {
-    env: { ...process.env, HANDBRAKE_LOG_LEVEL: '1' },
-  });
+  const proc = spawn(ffmpegBin, args);
 
+  let duration = 0;
   let lastPercent = 0;
 
-  hb.stderr.on('data', (data) => {
+  proc.stderr.on('data', (data) => {
     const text = data.toString();
-    const match = text.match(/Encoding:.*?(\d+\.\d+)%/);
-    if (match) {
-      const percent = parseFloat(match[1]);
+    const durMatch = text.match(/Duration:\s*(\d+):(\d+):(\d+)\.(\d+)/);
+    if (durMatch && duration === 0) {
+      const h = parseInt(durMatch[1], 10);
+      const m = parseInt(durMatch[2], 10);
+      const s = parseInt(durMatch[3], 10);
+      duration = h * 3600 + m * 60 + s;
+    }
+    const timeMatch = text.match(/time=(\d+):(\d+):(\d+)\.(\d+)/);
+    if (timeMatch && duration > 0) {
+      const h = parseInt(timeMatch[1], 10);
+      const m = parseInt(timeMatch[2], 10);
+      const s = parseInt(timeMatch[3], 10);
+      const current = h * 3600 + m * 60 + s;
+      const percent = Math.min(99, Math.round((current / duration) * 100));
       if (percent !== lastPercent) {
         lastPercent = percent;
-        updateTask({
-          progress: Math.min(percent, 100),
-          status: percent >= 100 ? 'completed' : 'processing',
-        });
+        updateTask({ progress: percent, status: 'processing' });
       }
     }
   });
 
-  hb.on('close', (code) => {
+  proc.on('close', (code) => {
     if (code === 0 && existsSync(outputPath)) {
       updateTask({ status: 'completed', progress: 100, outputPath });
     } else {
-      updateTask({
-        status: 'failed',
-        error: `HandBrakeCLI exited with code ${code}`,
-      });
+      updateTask({ status: 'failed', error: `ffmpeg exited with code ${code}` });
     }
   });
 
-  hb.on('error', (err) => {
+  proc.on('error', (err) => {
     updateTask({ status: 'failed', error: err.message });
   });
 }
