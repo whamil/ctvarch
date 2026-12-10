@@ -248,10 +248,12 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
 
         if (dataUrl) {
           try {
+            const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
+            const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.jpg`;
             const thumbRes = await fetch(`/api/videos/${savedVideoId}/thumbnail`, {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ dataUrl }),
+              body: JSON.stringify({ dataUrl, filename: thumbFilename }),
             });
 
             if (thumbRes.ok) {
