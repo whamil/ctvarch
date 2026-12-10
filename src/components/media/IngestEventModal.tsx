@@ -151,7 +151,7 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
       const blob = dataUrlToBlob(dataUrl);
 
 const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
-            const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.jpg`;
+            const thumbFilename = `${project?.client || 'client'}_${project?.venue || 'venue'}_${thumbDate}.jpg`;
             const thumbHandle = await (window as any).showSaveFilePicker({
               suggestedName: thumbFilename,
         types: [
@@ -251,7 +251,7 @@ const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
         if (dataUrl) {
           try {
             const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
-            const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.jpg`;
+            const thumbFilename = `${project?.client || 'client'}_${project?.venue || 'venue'}_${thumbDate}.jpg`;
             const thumbRes = await fetch(`/api/videos/${savedVideoId}/thumbnail`, {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
@@ -293,7 +293,7 @@ const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
 
   const handleThumbDownload = useCallback(() => {
     const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
-    const thumbFilename = `${project?.client || 'client'}_theme_${thumbDate}.png`;
+    const thumbFilename = `${project?.client || 'client'}_${project?.venue || 'venue'}_${thumbDate}.png`;
     if (!thumbCanvasUrl) return;
     const link = document.createElement('a');
     link.href = thumbCanvasUrl;
