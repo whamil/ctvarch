@@ -59,7 +59,14 @@ export default function EditProjectModal({ project, onClose, onSave }: EditProje
     }
   }, [project, revokeReplaceObjectUrl]);
 
-  const handleReplaceVideo = useCallback(async () => {
+  const handleEditThumbnailFromExisting = useCallback(() => {
+    if (!project?.streamUrl) return;
+    revokeReplaceObjectUrl();
+    setReplaceVideoFile(null);
+    setReplaceVideoUrl(project.streamUrl);
+    setReplaceThumbCanvasUrl(null);
+    setReplacingVideo(true);
+  }, [project, revokeReplaceObjectUrl]);
     try {
       const [fileHandle] = await (window as any).showOpenFilePicker({
         types: [
@@ -313,6 +320,13 @@ const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
                     {project.streamUrl}
                   </code>
                 </div>
+                <button
+                  type="button"
+                  onClick={handleEditThumbnailFromExisting}
+                  className="mt-2 px-4 py-2 border border-outline-variant text-on-surface-variant rounded-DEFAULT font-body-sm text-body-sm hover:bg-surface-container-low transition-colors"
+                >
+                  Edit Thumbnail from Current Video
+                </button>
               </div>
             )}
 
