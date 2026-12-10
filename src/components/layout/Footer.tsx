@@ -7,7 +7,7 @@ export default function Footer() {
         <span className="text-headline-sm font-headline-sm font-bold text-secondary">
           CTV <span className="text-primary">ARCHIVE</span>
         </span>
-        <span className="text-body-sm text-on-surface-variant ml-4">© 2024 All rights reserved.</span>
+        <span className="text-body-sm text-on-surface-variant ml-4">© {new Date().getFullYear()} All rights reserved.</span>
       </div>
       <nav aria-label="Footer navigation">
         <ul className="flex gap-6">
