@@ -76,14 +76,41 @@ export default function EventCardStrip() {
   useEffect(() => {
     if (!showCalendar) return;
 
-    autoHideTimerRef.current = setTimeout(() => {
-      setShowCalendar(false);
-    }, 5000);
+    const ACTIVITY_EVENTS = [
+      'scroll',
+      'wheel',
+      'mousemove',
+      'mousedown',
+      'keydown',
+      'touchstart',
+      'touchmove',
+      'pointerdown',
+      'pointermove',
+    ];
+
+    const scheduleHide = () => {
+      if (autoHideTimerRef.current) {
+        clearTimeout(autoHideTimerRef.current);
+      }
+      autoHideTimerRef.current = setTimeout(() => {
+        setShowCalendar(false);
+      }, 8000);
+    };
+
+    const handleActivity = () => {
+      scheduleHide();
+    };
+
+    scheduleHide();
+    ACTIVITY_EVENTS.forEach((event) =>
+      window.addEventListener(event, handleActivity, { passive: true })
+    );
 
     return () => {
       if (autoHideTimerRef.current) {
         clearTimeout(autoHideTimerRef.current);
       }
+      ACTIVITY_EVENTS.forEach((event) => window.removeEventListener(event, handleActivity));
     };
   }, [showCalendar]);
 
