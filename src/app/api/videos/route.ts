@@ -350,6 +350,28 @@ export async function POST(request: Request) {
         if (target) {
           if (proxyPath) target.proxyPath = proxyPath;
           if (posterPaths.length) target.posterPaths = posterPaths;
+
+          // AI Auto Video Theme Logo: use a representative poster frame as thumbnail
+          let aiThemeLogo = false;
+          try {
+            const settingsPath = path.join(process.cwd(), 'public', 'img', 'branding', 'settings.json');
+            if (require('fs').existsSync(settingsPath)) {
+              aiThemeLogo = JSON.parse(require('fs').readFileSync(settingsPath, 'utf-8'))?.aiThemeLogo === true;
+            }
+          } catch {}
+          if (aiThemeLogo && posterPaths.length) {
+            const themePoster = posterPaths[Math.floor(posterPaths.length / 2)];
+            target.thumbnailPath = themePoster;
+            target.updatedAt = new Date().toISOString();
+            writeVideosDb(all);
+            // mirror into prisma VideoThumbnail if present
+            prisma.videoThumbnail.upsert({
+              where: { videoId: videoRecord.id },
+              update: { filePath: themePoster, filename: path.basename(themePoster), mimeType: 'image/jpeg' },
+              create: { videoId: videoRecord.id, filename: path.basename(themePoster), filePath: themePoster, mimeType: 'image/jpeg' },
+            }).catch(() => {});
+          }
+
           target.updatedAt = new Date().toISOString();
           writeVideosDb(all);
         }
