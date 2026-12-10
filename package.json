@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "setup": "node scripts/setup.mjs",
+    "dev": "next dev",
+  "setup": "node scripts/setup.mjs",
     "build": "npm run ingest:2027 && next build",
     "start": "next start",
     "lint": "next lint",
