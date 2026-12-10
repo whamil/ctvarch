@@ -73,7 +73,13 @@ export default function MediaGrid({ filters = {}, searchQuery = '' }: MediaGridP
         throw new Error(err.error || `Failed to remove video (${response.status})`);
       }
 
-      setItems((prev) => prev.filter((i) => i.id !== item.id));
+      setItems((prev) =>
+        prev.map((i) =>
+          i.id === item.id
+            ? { ...i, videoId: undefined, streamUrl: '', thumbnailUrl: '' }
+            : i
+        )
+      );
     } catch (error) {
       console.error('Clear error:', error);
       alert(error instanceof Error ? error.message : 'Failed to remove video');
