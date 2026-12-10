@@ -1,0 +1,931 @@
+{
+  "JAN-2022": {
+    "month": "JAN",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-01-07",
+        "client": "SAATCH - PFIZER",
+        "brand": "LEADERSHIP MEETING"
+      },
+      {
+        "date": "2022-01-10",
+        "client": "PLDT HOME SUMMIT",
+        "brand": null
+      },
+      {
+        "date": "2022-01-10",
+        "client": "PLDT HOME WINNERS' CIRCLE",
+        "brand": null
+      },
+      {
+        "date": "2022-01-10",
+        "client": "SAATCHI - PFIZER",
+        "brand": "ACHIEVERS' AWARDS NIGHT"
+      },
+      {
+        "date": "2022-01-12",
+        "client": "SANOFI",
+        "brand": null
+      },
+      {
+        "date": "2022-01-12",
+        "client": "INFLIFE",
+        "brand": "INLIFE NATCON"
+      },
+      {
+        "date": "2022-01-13",
+        "client": "SAATCHI - PFIZER",
+        "brand": "OPENING PLENARY SESSION"
+      },
+      {
+        "date": "2021-01-14",
+        "client": "SAATCHI - PFIZER",
+        "brand": "FELLOWSHIP NIGHT"
+      },
+      {
+        "date": "2022-01-21",
+        "client": "PLDT",
+        "brand": "ITS A WRAP POST HOLIDAY EVENT"
+      },
+      {
+        "date": "2021-01-21",
+        "client": "NHS (Nestle Health Science)",
+        "brand": null
+      },
+      {
+        "date": "2022-01-21",
+        "client": "WIN",
+        "brand": "WIN KO 2022"
+      },
+      {
+        "date": "2022-01-28",
+        "client": "PLDT - SMART",
+        "brand": "Take The LEAD - Data Privacy Office"
+      },
+      {
+        "date": "2022-01-31",
+        "client": "SMART",
+        "brand": "SMART Hallyu Hangouts Cha Eun-Woo"
+      }
+    ]
+  },
+  "FEB-2022": {
+    "month": "FEB",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-02-07",
+        "client": "Galderma",
+        "brand": "Galderma Nascon and Awards Night Day 1"
+      },
+      {
+        "date": "2022-02-08",
+        "client": "Galderma",
+        "brand": "Galderma Nascon Day 2"
+      },
+      {
+        "date": "2022-02-16",
+        "client": "JOLLIBEE PH",
+        "brand": "NATCON 2022"
+      },
+      {
+        "date": "2022-02-18",
+        "client": "JOLLIBEE PH",
+        "brand": "NATCON 2022"
+      },
+      {
+        "date": "2022-02-19",
+        "client": "Smart",
+        "brand": "Ben&Ben Meet & Greet"
+      },
+      {
+        "date": "2022-02-24",
+        "client": "BURGER KING",
+        "brand": "NATCON 2022 AND QSC AWARDS"
+      },
+      {
+        "date": "February - March",
+        "client": "Smart",
+        "brand": "GigaPower Every Day"
+      }
+    ]
+  },
+  "MAR-2022": {
+    "month": "MAR",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-03-02",
+        "client": "WYETH",
+        "brand": "SD Summit"
+      },
+      {
+        "date": "2022-03-04",
+        "client": "CIGNAL",
+        "brand": "Cignal Natcon 2022"
+      },
+      {
+        "date": "2022-03-04",
+        "client": "RECKITT",
+        "brand": "Reckitt Awards"
+      },
+      {
+        "date": "2022-03-08",
+        "client": "SMART",
+        "brand": "Smart Wireless Summit - Power Up 2022"
+      },
+      {
+        "date": "2022-03-10",
+        "client": "CHOWKING",
+        "brand": "NATCON 2022"
+      },
+      {
+        "date": "2022-03-11",
+        "client": "PLDT",
+        "brand": "CX Congress"
+      },
+      {
+        "date": "2022-03-16",
+        "client": "InLife",
+        "brand": null
+      },
+      {
+        "date": "2022-03-17",
+        "client": "JFC NA 2022",
+        "brand": "NATCON 2022"
+      },
+      {
+        "date": "2022-03-24",
+        "client": "LUAP",
+        "brand": "2021 PLIC"
+      },
+      {
+        "date": "2022-03-25",
+        "client": "LUAP",
+        "brand": "2021 PLIC"
+      },
+      {
+        "date": "2022-03-29",
+        "client": "GREENWICH",
+        "brand": "NATCON 2022"
+      },
+      {
+        "date": null,
+        "client": "VIATRIS",
+        "brand": "Natcon"
+      }
+    ]
+  },
+  "APR-2022": {
+    "month": "APR",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-04-08",
+        "client": "PLDT",
+        "brand": "PLDT Q2 2022 Townhall"
+      },
+      {
+        "date": "2022-04-12",
+        "client": "PCPPI",
+        "brand": "PCPPI Summit 2022"
+      },
+      {
+        "date": "2022-04-25",
+        "client": "PLDT",
+        "brand": "Fast Hub"
+      },
+      {
+        "date": "2022-04-29",
+        "client": "SMIS",
+        "brand": "2022 Natcon"
+      }
+    ]
+  },
+  "MAY-2022": {
+    "month": "MAY",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-05-04",
+        "client": "PLDT",
+        "brand": "LGP Workshop"
+      },
+      {
+        "date": "May 6-7, 2022",
+        "client": "SMART",
+        "brand": "Smart Youtube Next Up"
+      },
+      {
+        "date": "2022-05-13",
+        "client": "WIN",
+        "brand": "WIN PLA 2022"
+      },
+      {
+        "date": "2022-05-13",
+        "client": "SANOFI",
+        "brand": "2021 Sales Awards"
+      },
+      {
+        "date": "2022-05-27",
+        "client": "PAL",
+        "brand": "PAL CARGO AWARDS"
+      },
+      {
+        "date": "2022-05-30",
+        "client": "Abbott",
+        "brand": "Iberet Gamification"
+      },
+      {
+        "date": "2022-05-31",
+        "client": "Galderma",
+        "brand": "Skin Awareness Month Webinar"
+      }
+    ]
+  },
+  "JUNE-2022": {
+    "month": "JUNE",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-06-22",
+        "client": "Smart",
+        "brand": "5G Frontliner (Distirbutors Run)"
+      },
+      {
+        "date": "2022-06-27",
+        "client": "PCPPI",
+        "brand": "PCPPI - ASM RECORDING"
+      },
+      {
+        "date": "2022-06-30",
+        "client": "PLDT",
+        "brand": "Fast Hub"
+      }
+    ]
+  },
+  "JULY-2022": {
+    "month": "JULY",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-07-08",
+        "client": "Jollibee Bounce Forward Awrads",
+        "brand": "JB BFA 2021"
+      },
+      {
+        "date": "2022-07-18",
+        "client": "Smart",
+        "brand": "5G Frontliner (KA Run)"
+      },
+      {
+        "date": "2022-07-21",
+        "client": "Cignal",
+        "brand": "Cignal 13th anniversary"
+      },
+      {
+        "date": "2022-07-21",
+        "client": "JB PH",
+        "brand": "JB Leaders' Summit"
+      },
+      {
+        "date": "2022-07-28",
+        "client": "Maya",
+        "brand": "Maya Business Launch"
+      }
+    ]
+  },
+  "AUG-2022": {
+    "month": "AUG",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-08-15",
+        "client": "SMART",
+        "brand": "Project Brie"
+      },
+      {
+        "date": "2022-08-26",
+        "client": "Emerson",
+        "brand": "Emerson 2022 Service Awards"
+      },
+      {
+        "date": "AUGUST 9-10, 2022",
+        "client": "JFC NORTH AMERICA",
+        "brand": "JFC STORE OPENING - NEW YORK"
+      }
+    ]
+  },
+  "SEPT-2022": {
+    "month": "SEPT",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-09-29",
+        "client": "SMART",
+        "brand": "eBizNovation Tourism Webinar"
+      }
+    ]
+  },
+  "OCT-2022": {
+    "month": "OCT",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "2022-10-03",
+        "client": "PLDT SMART",
+        "brand": "CX Congress"
+      },
+      {
+        "date": "2022-10-05",
+        "client": "InLife",
+        "brand": "InLife Partnership"
+      },
+      {
+        "date": "2022-10-27",
+        "client": "PLDT",
+        "brand": "Quiz Night - Send Off Party"
+      }
+    ]
+  },
+  "NOV-2022": {
+    "month": "NOV",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "November 2-4, 2022",
+        "client": "RCBC",
+        "brand": "Singapore FinTech Festival 2022"
+      },
+      {
+        "date": "Nov 22 - 23, 2022",
+        "client": "JFC",
+        "brand": "JFC DIGICON"
+      }
+    ]
+  },
+  "DEC-2022": {
+    "month": "DEC",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "December 5-7, 2023",
+        "client": "RCBC",
+        "brand": "RCBC Booth Activation"
+      },
+      {
+        "date": "2023-12-07",
+        "client": "PLDT SMART",
+        "brand": "DDB Project Cornerstone"
+      },
+      {
+        "date": "December 9 , 2021",
+        "client": "PLDT",
+        "brand": "PLDT CX Congress On The Road"
+      },
+      {
+        "date": "December 9 , 2021",
+        "client": "Emerson",
+        "brand": "Emerson Year End Party - COMRES"
+      },
+      {
+        "date": "December 10 , 2022",
+        "client": "Emerson",
+        "brand": "Emerson Year End Party - GFS"
+      },
+      {
+        "date": "December 10 , 2022",
+        "client": "Emerson",
+        "brand": "Emerson Year End Party - ASPG"
+      },
+      {
+        "date": "December 14 , 2023",
+        "client": "SM",
+        "brand": "SM Super Malls 2022 Year-End Party"
+      },
+      {
+        "date": "December 15 , 2023",
+        "client": "PLDT Home",
+        "brand": "PLDT Home Christmas Party"
+      },
+      {
+        "date": "2022-12-18",
+        "client": "Smart",
+        "brand": "Ben & Ben Send Off Concert"
+      },
+      {
+        "date": "2022-12-15",
+        "client": "AG&P",
+        "brand": "AG&P 2022 Year End Party & Recognition Night"
+      }
+    ]
+  },
+  "JAN-2023": {
+    "month": "JAN",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-01-09",
+        "client": "BPI AIA",
+        "brand": "BPI AIA"
+      },
+      {
+        "date": "2023-01-24",
+        "client": "GSK",
+        "brand": "GSK Natcon"
+      }
+    ]
+  },
+  "FEB-2023": {
+    "month": "FEB",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-02-01",
+        "client": "Galderma",
+        "brand": "Galderma Natcon 2023"
+      },
+      {
+        "date": "2023-02-02",
+        "client": "Pepsico",
+        "brand": "Pepsico Townhall"
+      },
+      {
+        "date": "2023-02-07",
+        "client": "PCPPI",
+        "brand": "PCPPI Summit 2023"
+      },
+      {
+        "date": "2023-02-08",
+        "client": "PCPPI",
+        "brand": "PCPPI Summit 2023"
+      },
+      {
+        "date": "2023-02-10",
+        "client": "Metrobank",
+        "brand": "IBS Convention"
+      },
+      {
+        "date": "2023-02-11",
+        "client": "Metrobank",
+        "brand": "Metrobank 2023 Natcon"
+      },
+      {
+        "date": "2023-02-21",
+        "client": "Mang Inasal",
+        "brand": "MI 2023 Convention"
+      },
+      {
+        "date": "2023-02-21",
+        "client": "PLDT Smart",
+        "brand": "PLDT Smart NATCON"
+      },
+      {
+        "date": "2023-02-22",
+        "client": "Nestle Health Science",
+        "brand": "NHS 2023 Natcon"
+      },
+      {
+        "date": "February 23, 2023",
+        "client": "GSK",
+        "brand": "Flu"
+      },
+      {
+        "date": "2023-02-28",
+        "client": "Cignal",
+        "brand": "Cignal Natcon 2023"
+      }
+    ]
+  },
+  "MAR-2023": {
+    "month": "MAR",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-03-04",
+        "client": "Pepsico - Benby",
+        "brand": "Pepsico-Benby 2023 Nascon"
+      },
+      {
+        "date": "2023-03-06",
+        "client": "Burger King",
+        "brand": "BK 2023 Convention"
+      },
+      {
+        "date": "2023-03-07",
+        "client": "Greenwich",
+        "brand": "Greenwich 2023 Natcon"
+      },
+      {
+        "date": "2023-03-14",
+        "client": "JFC NA",
+        "brand": "FSC Awards"
+      },
+      {
+        "date": "2023-03-16",
+        "client": "JFC NA",
+        "brand": "JFC NA 2023 Natcon"
+      },
+      {
+        "date": "2023-03-16",
+        "client": "Great Foods Solution",
+        "brand": null
+      },
+      {
+        "date": "2023-03-18",
+        "client": "Metrobank",
+        "brand": "IBS Convention"
+      },
+      {
+        "date": "2023-03-22",
+        "client": "InLife",
+        "brand": "InLife COH"
+      },
+      {
+        "date": "2023-03-31",
+        "client": "SMIS",
+        "brand": null
+      }
+    ]
+  },
+  "APR-2023": {
+    "month": "APR",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-04-03",
+        "client": "BPI",
+        "brand": "BPI AIA 2022 Alpha Awards"
+      }
+    ]
+  },
+  "MAY-2023": {
+    "month": "MAY",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-05-03",
+        "client": "GSK",
+        "brand": "GSK Trelegy"
+      },
+      {
+        "date": "May 4 - 7, 2023",
+        "client": "Smart",
+        "brand": "MPL Season 11 Finals Booth"
+      },
+      {
+        "date": "2023-05-08",
+        "client": "AIA",
+        "brand": "AIA Townhall Meeting"
+      },
+      {
+        "date": "2023-05-11",
+        "client": "Galderma Philippines Inc",
+        "brand": "Skin Awareness Month HCP Event"
+      },
+      {
+        "date": "2023-05-17",
+        "client": "GSK",
+        "brand": "GSK Trelegy Visayas Run - Cebu"
+      },
+      {
+        "date": "2023-05-29",
+        "client": "Fntech Alliance",
+        "brand": "Fintech Alliance GMM"
+      }
+    ]
+  },
+  "JUN-2023": {
+    "month": "JUN",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-06-13",
+        "client": "PCPPI",
+        "brand": "PCPPI ASM 2023"
+      }
+    ]
+  },
+  "JUL-2023": {
+    "month": "JUL",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-07-06",
+        "client": "KFC",
+        "brand": "KFC Chicken Supremacy"
+      },
+      {
+        "date": "2023-07-10",
+        "client": "PLDT Smart",
+        "brand": "Magic of We Employee Townhall"
+      },
+      {
+        "date": "2023-07-18",
+        "client": "RCBC",
+        "brand": "Product Launch of the RCBC Digital App"
+      },
+      {
+        "date": "July",
+        "client": "JFC",
+        "brand": "JFC Milestone Exhibit"
+      },
+      {
+        "date": "July",
+        "client": "PLDT Home",
+        "brand": "PLDT Home Summit"
+      }
+    ]
+  },
+  "AUG-2023": {
+    "month": "AUG",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-08-01",
+        "client": "RCBC",
+        "brand": "Fintech Alliance Press Launch"
+      },
+      {
+        "date": "August 7 - 8, 2023",
+        "client": "RCBC",
+        "brand": "Fintech Alliance INDX 3.0 Summit"
+      },
+      {
+        "date": "August 9 - 11, 2023",
+        "client": "LUAP + MDRT",
+        "brand": "LifeCon PH"
+      },
+      {
+        "date": "2023-08-11",
+        "client": "Emerson",
+        "brand": null
+      },
+      {
+        "date": "2023-08-14",
+        "client": "JFC",
+        "brand": "JFC Leaders Summit"
+      },
+      {
+        "date": "2023-08-15",
+        "client": "JFC",
+        "brand": "JFC Leaders Summit"
+      },
+      {
+        "date": "2023-08-16",
+        "client": "JFC",
+        "brand": "JFC Leaders Summit"
+      }
+    ]
+  },
+  "SEPT-2023": {
+    "month": "SEPT",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-09-19",
+        "client": "Smart",
+        "brand": "University Clash"
+      },
+      {
+        "date": "2023-09-22",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-09-23",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-09-24",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-09-25",
+        "client": "JFC",
+        "brand": "JFC MILESTONES"
+      },
+      {
+        "date": "Sept 28 - 29",
+        "client": "Smart",
+        "brand": "Twice World Tour"
+      },
+      {
+        "date": "2023-09-30",
+        "client": "Smart",
+        "brand": "Twice World Tour"
+      }
+    ]
+  },
+  "OCT-2023": {
+    "month": "OCT",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-10-01",
+        "client": "Smart",
+        "brand": "Twice World Tour"
+      },
+      {
+        "date": "2023-10-02",
+        "client": "JFC Milestone",
+        "brand": "JFC Milestone"
+      },
+      {
+        "date": "2023-10-05",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-10-06",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-10-07",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-10-08",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-10-07",
+        "client": "CTV Outreach Program",
+        "brand": null
+      },
+      {
+        "date": "2023-10-08",
+        "client": "JFC Milestone",
+        "brand": "JFC Milestone"
+      },
+      {
+        "date": "2023-10-11",
+        "client": "TNT Hermosa Zamboanga",
+        "brand": "TNT Hermosa Festival"
+      },
+      {
+        "date": "2023-10-14",
+        "client": "PLDT",
+        "brand": "PLDT Home Biz Grand Gathering 2023"
+      },
+      {
+        "date": "2023-10-18",
+        "client": "PLDT Smart",
+        "brand": "PLDT Smart Excellence Awards"
+      },
+      {
+        "date": "2023-10-18",
+        "client": "AIA",
+        "brand": "AIA Q3 Townhall"
+      },
+      {
+        "date": "October 19-22, 2023",
+        "client": "TNT Masskara Festival",
+        "brand": "TNT Masskara Festival"
+      },
+      {
+        "date": "2023-10-25",
+        "client": "JFC Milestone",
+        "brand": "JFC Milestone"
+      },
+      {
+        "date": "2023-10-27",
+        "client": "KFC",
+        "brand": "Project Solo"
+      }
+    ]
+  },
+  "NOV-2023": {
+    "month": "NOV",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-11-10",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-11-11",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-11-12",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "Nov 15 - 18, 2023",
+        "client": "RCBC / Fintech Alliance",
+        "brand": "Singapore Fintech Festival"
+      },
+      {
+        "date": "2023-11-15",
+        "client": "Acciona",
+        "brand": "Acciona SEA Townhall Q3"
+      },
+      {
+        "date": "2023-11-19",
+        "client": "ACE SAATCHI - TNT",
+        "brand": "TNT - Petmaloop"
+      },
+      {
+        "date": "2023-11-21",
+        "client": "PLDT Home",
+        "brand": "Hamilton PLDT Home Corporate Night"
+      },
+      {
+        "date": "2023-11-23",
+        "client": "BPI AIA",
+        "brand": "BPI AIA Hamilton"
+      },
+      {
+        "date": "2023-11-26",
+        "client": "PLDT Gabay Guro Graduation",
+        "brand": "Simpleng Handog"
+      },
+      {
+        "date": "2023-11-28",
+        "client": "PLDT Home",
+        "brand": "PLDT StreamTV"
+      }
+    ]
+  },
+  "DEC-2023": {
+    "month": "DEC",
+    "year": "2023",
+    "projects": [
+      {
+        "date": "2023-12-01",
+        "client": "AIA",
+        "brand": "AIA YEP 2023"
+      },
+      {
+        "date": "2023-12-04",
+        "client": "Jollibee Foods Corp",
+        "brand": "JFC YEP 2023"
+      },
+      {
+        "date": "2023-12-06",
+        "client": "KFC",
+        "brand": "KFC Christmas Lighting"
+      },
+      {
+        "date": "2023-12-06",
+        "client": "Smart",
+        "brand": "Project Hot Choco Photoshoot"
+      },
+      {
+        "date": "2023-12-09",
+        "client": "Medicard",
+        "brand": "Medicard YEP"
+      },
+      {
+        "date": "2023-12-12",
+        "client": "GSK",
+        "brand": "GSK Natcon / IndieFest"
+      },
+      {
+        "date": "2023-12-13",
+        "client": "GSK",
+        "brand": "GSK Natcon / Team Building"
+      },
+      {
+        "date": "December 13-22, 2022",
+        "client": "RCBC",
+        "brand": "RCBC H2 Activation"
+      },
+      {
+        "date": "2023-12-14",
+        "client": "PLDT SMART",
+        "brand": "PLDT SMART Officers' Xmas Party"
+      },
+      {
+        "date": "2023-12-16",
+        "client": "KFC",
+        "brand": "KFC Christmas Campaign"
+      },
+      {
+        "date": "December 16-17, 2023",
+        "client": "KFC",
+        "brand": "KFC Christmas Campaign"
+      },
+      {
+        "date": "2023-12-21",
+        "client": "RCBC",
+        "brand": "RCBC Christmas Event"
+      },
+      {
+        "date": "2023-12-21",
+        "client": "CTV Inc.",
+        "brand": "Chritsmas Party"
+      }
+    ]
+  }
+}

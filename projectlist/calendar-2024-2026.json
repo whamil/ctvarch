@@ -1,0 +1,1541 @@
+{
+  "JAN-2024": {
+    "month": "JAN",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-01-06",
+        "client": "BPI AIA",
+        "brand": "BPI AIA 2024 SKO"
+      },
+      {
+        "date": "2024-01-15",
+        "client": "INLIFE",
+        "brand": "INLIFE"
+      },
+      {
+        "date": "2024-01-17",
+        "client": "Smart",
+        "brand": "Project Hot Choco"
+      },
+      {
+        "date": "2024-01-26",
+        "client": "AIA PHILIPPINES",
+        "brand": "AIA 2024 Employee Kick off"
+      },
+      {
+        "date": "2024-01-29",
+        "client": "Galderma",
+        "brand": "Galderma NasCon 2024"
+      },
+      {
+        "date": "2024-01-29",
+        "client": "Astra Zeneca",
+        "brand": "Astra Zeneca Bizcon"
+      },
+      {
+        "date": "2024-01-30",
+        "client": "Astra Zeneca",
+        "brand": "Astra Zeneca Bizcon"
+      }
+    ]
+  },
+  "FEB-2024": {
+    "month": "FEB",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-02-01",
+        "client": "Mang Inasal",
+        "brand": "MI 2024 Natcon"
+      },
+      {
+        "date": "2024-02-03",
+        "client": "La Salle",
+        "brand": "La Salle Homecoming '99"
+      },
+      {
+        "date": "2024-02-03",
+        "client": "Metrobank",
+        "brand": "Metrobank BBS Convention"
+      },
+      {
+        "date": "2024-02-13",
+        "client": "GSK",
+        "brand": "GSK 2024 Pulmo Summit"
+      },
+      {
+        "date": "February 14-15, 2024",
+        "client": "JB PH Rehearsals",
+        "brand": null
+      },
+      {
+        "date": "February 14-15, 2024",
+        "client": "Greenwich - Rehearsals",
+        "brand": null
+      },
+      {
+        "date": "2024-02-15",
+        "client": "PLDT-SMART",
+        "brand": "PLDT-SMART Natcon"
+      },
+      {
+        "date": "2024-02-16",
+        "client": "GSK",
+        "brand": "GSK 2024 Pulmo Summit"
+      },
+      {
+        "date": "2024-02-17",
+        "client": "PHS 2024 Asia Tour Fan Meeting",
+        "brand": "SIKcret Time in Manila"
+      },
+      {
+        "date": "2024-02-18",
+        "client": "Greenwich - Rehearsals",
+        "brand": null
+      },
+      {
+        "date": "2024-02-19",
+        "client": "Greenwich NatCon",
+        "brand": null
+      },
+      {
+        "date": "2024-02-21",
+        "client": "GSK",
+        "brand": "GSK 2024 Pulmo Summit"
+      },
+      {
+        "date": "2024-02-23",
+        "client": "Metrobank",
+        "brand": "CBS Convention"
+      },
+      {
+        "date": "2024-02-26",
+        "client": "Burger King - Rehearsals",
+        "brand": null
+      },
+      {
+        "date": "2024-02-27",
+        "client": "Burger King",
+        "brand": "BK Natcon"
+      },
+      {
+        "date": "2024-02-28",
+        "client": "Jollibee PH",
+        "brand": "JB PH 2024 Natcon"
+      }
+    ]
+  },
+  "MAR-2024": {
+    "month": "MAR",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-03-04",
+        "client": "RED RIBBON",
+        "brand": "RR 2024 NATCON"
+      },
+      {
+        "date": "2024-03-05",
+        "client": "TNT",
+        "brand": "TNT Tropang Giga Meet and Greet"
+      },
+      {
+        "date": "2024-03-05",
+        "client": "JFC NA",
+        "brand": "JFC NA 2023 FSC"
+      },
+      {
+        "date": "2024-03-07",
+        "client": "JFC NA",
+        "brand": "JFC NA 2024 NATCON - JB + RR CK"
+      },
+      {
+        "date": "2024-03-09",
+        "client": "Metrobank",
+        "brand": "FMS Convention"
+      },
+      {
+        "date": "2024-03-13",
+        "client": "PLDT Smart",
+        "brand": "Internal MVP Townhall"
+      },
+      {
+        "date": "2024-03-16",
+        "client": "Metrobank",
+        "brand": "IBS Convention"
+      },
+      {
+        "date": "2024-03-20",
+        "client": "SMIS Day 1",
+        "brand": "SMIS Natcon (Purefoods Day)"
+      },
+      {
+        "date": "2024-03-21",
+        "client": "SMIS Day 2",
+        "brand": "SMIS Natcon (Magnolia Day)"
+      },
+      {
+        "date": "2024-03-21",
+        "client": "BPI AIA",
+        "brand": "BPI AIA MDRT 2024"
+      },
+      {
+        "date": "2024-03-22",
+        "client": "BPI AIA",
+        "brand": "BPI AIA 2023 ALPHA AWARDS"
+      }
+    ]
+  },
+  "APR-2024": {
+    "month": "APR",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-04-02",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW"
+      },
+      {
+        "date": "2024-04-03",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW"
+      },
+      {
+        "date": "2024-04-04",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW"
+      },
+      {
+        "date": "2024-04-08",
+        "client": "JB PH",
+        "brand": "JB PH 2023 PAPE"
+      },
+      {
+        "date": "2024-04-15",
+        "client": "PCPPI",
+        "brand": "Pepsi 2023"
+      },
+      {
+        "date": "2024-04-15",
+        "client": "GFS",
+        "brand": "GFS Awards Night 2024"
+      },
+      {
+        "date": "2024-04-16",
+        "client": "PCPPI",
+        "brand": "Pepsi 2023"
+      }
+    ]
+  },
+  "MAY-2024": {
+    "month": "MAY",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-05-07",
+        "client": "RCBC",
+        "brand": "DMW MOU Signing"
+      },
+      {
+        "date": "2024-05-15",
+        "client": "GSK",
+        "brand": "GSK Arexvy"
+      },
+      {
+        "date": "May 22-26, 2024",
+        "client": "Smart",
+        "brand": "Smar MPL S13 Playoffs"
+      }
+    ]
+  },
+  "JUN-2024": {
+    "month": "JUN",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-06-03",
+        "client": "AstraZeneca Healthway",
+        "brand": "Astra Zeneca Healthway Visit"
+      },
+      {
+        "date": "2024-06-04",
+        "client": "Astra Zeneca",
+        "brand": "AZ Townhall"
+      },
+      {
+        "date": "2024-06-19",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW Booth Activation"
+      },
+      {
+        "date": "2024-06-20",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW Booth Activation"
+      },
+      {
+        "date": "2024-06-21",
+        "client": "RCBC",
+        "brand": "RCBC H2 OFW Booth Activation"
+      },
+      {
+        "date": "2024-06-27",
+        "client": "AstraZeneca",
+        "brand": "MY Conference"
+      },
+      {
+        "date": "2024-06-30",
+        "client": "Smart",
+        "brand": "SGA Booth: Smart University Clash"
+      }
+    ]
+  },
+  "JUL-2024": {
+    "month": "JUL",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-07-02",
+        "client": "InLife",
+        "brand": "2024 Mid Year Conference"
+      },
+      {
+        "date": "2024-07-10",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R4B"
+      },
+      {
+        "date": "2024-07-15",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R1"
+      },
+      {
+        "date": "2024-07-17",
+        "client": "JB PH",
+        "brand": "JB Midyear Business Update"
+      },
+      {
+        "date": "2024-07-18",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R2"
+      },
+      {
+        "date": "2024-07-18",
+        "client": "AIA PH",
+        "brand": "AIA MID YEAR 2024"
+      },
+      {
+        "date": "July 23-25, 2024",
+        "client": "JB PH",
+        "brand": "JB PH LS 2024"
+      },
+      {
+        "date": "2024-07-26",
+        "client": "AstraZeneca x AC Health",
+        "brand": "AstraZeneca x AC Health MOU Signing"
+      },
+      {
+        "date": "2024-07-29",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R5"
+      }
+    ]
+  },
+  "AUG-2024": {
+    "month": "AUG",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-08-01",
+        "client": "STC Packaging Solutions",
+        "brand": "STC 30th Anniversay Celebration"
+      },
+      {
+        "date": "2024-08-03",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R6"
+      },
+      {
+        "date": "2024-08-06",
+        "client": "FinTech Alliance",
+        "brand": "Manila Tech Summit"
+      },
+      {
+        "date": "2024-08-07",
+        "client": "FinTech Alliance",
+        "brand": "Manila Tech Summit"
+      },
+      {
+        "date": "2024-08-08",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - NCR"
+      },
+      {
+        "date": "2024-08-10",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - CAR"
+      },
+      {
+        "date": "2024-08-12",
+        "client": "Mcdonald's",
+        "brand": "McCafe Media Launch"
+      },
+      {
+        "date": "2024-08-13",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R8"
+      },
+      {
+        "date": "2024-08-13",
+        "client": "Jollibee Philippines",
+        "brand": "JB PH MYBU - VM 2024"
+      },
+      {
+        "date": "2024-08-14",
+        "client": "Jollibee Philippines",
+        "brand": "JB PH MYBU - NL 2024"
+      },
+      {
+        "date": "2024-08-14",
+        "client": "Mcdonald's",
+        "brand": "McCafe Media Launch"
+      },
+      {
+        "date": "2024-08-15",
+        "client": "Jollibee Philippines",
+        "brand": "JB PH MYBU - SL 2024"
+      },
+      {
+        "date": "2024-08-16",
+        "client": "Mcdonald's",
+        "brand": "McCafe Media Launch"
+      },
+      {
+        "date": "2024-08-16",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R9"
+      },
+      {
+        "date": "2024-08-19",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R10"
+      },
+      {
+        "date": "2024-08-19",
+        "client": "SM Prime",
+        "brand": "SM Prime Excellence Awards"
+      },
+      {
+        "date": "2024-08-20",
+        "client": "Jollibee Philippines",
+        "brand": "JB PH MYBU - MM 2024"
+      },
+      {
+        "date": "2024-08-22",
+        "client": "PCDSI",
+        "brand": "PCDSI"
+      },
+      {
+        "date": "2024-08-23",
+        "client": "Emerson",
+        "brand": "Emerson Service Awards"
+      },
+      {
+        "date": "2024-08-27",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R11"
+      },
+      {
+        "date": "2024-08-29",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R13"
+      },
+      {
+        "date": "2024-08-29",
+        "client": "Palawan Group of Companies",
+        "brand": "PGC"
+      },
+      {
+        "date": "2024-08-31",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R7"
+      }
+    ]
+  },
+  "SEPT-2024": {
+    "month": "SEPT",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "September 03, 0204",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R3"
+      },
+      {
+        "date": "2024-09-05",
+        "client": "AstraZeneca",
+        "brand": "AZ PSMO Webinar"
+      },
+      {
+        "date": "2024-09-09",
+        "client": "SM Supermalls",
+        "brand": "SM More Unplugged Event"
+      },
+      {
+        "date": "2024-09-09",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R12"
+      },
+      {
+        "date": "September 11, 0204",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R3"
+      },
+      {
+        "date": "September 14, 0204",
+        "client": "DOT PHILIPPINES",
+        "brand": "DOT Love Biodiversity 2024 - R3"
+      },
+      {
+        "date": "2024-09-14",
+        "client": "INLIFE",
+        "brand": "INLIFE RETIREMENT ACTIVATION"
+      },
+      {
+        "date": "2024-09-25",
+        "client": "PLDT Gabay Guro",
+        "brand": "Seameo Member Countries' Conference"
+      },
+      {
+        "date": "2024-09-26",
+        "client": "PLDT Gabay Guro",
+        "brand": "Seameo Member Countries' Conference"
+      },
+      {
+        "date": "2024-09-29",
+        "client": "PLDT Gabay Guro",
+        "brand": "Grand Gathering 2024"
+      }
+    ]
+  },
+  "OCT-2024": {
+    "month": "OCT",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-10-06",
+        "client": "PLDT Gabay Guro",
+        "brand": "Teachers 2024 / Launch of the 8th Pillar"
+      },
+      {
+        "date": "2024-10-10",
+        "client": "SM",
+        "brand": "SM 10.10"
+      },
+      {
+        "date": "2024-10-10",
+        "client": "DOT - Manila Art",
+        "brand": "DOT Photobooth"
+      },
+      {
+        "date": "2024-10-23",
+        "client": "Rotarix",
+        "brand": null
+      },
+      {
+        "date": "2024-10-09",
+        "client": "KFC",
+        "brand": "2024 KFC 400th Store"
+      },
+      {
+        "date": "2024-10-23",
+        "client": "PLDT",
+        "brand": "PLDT November To Remember"
+      }
+    ]
+  },
+  "NOV-2024": {
+    "month": "NOV",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "November 6-8, 2024",
+        "client": "RCBC",
+        "brand": "RCBC SFF 2024"
+      },
+      {
+        "date": "November 6-8, 2024",
+        "client": "RCBC",
+        "brand": "SFF Fintech Alliance 2024"
+      },
+      {
+        "date": "November 6-8, 2024",
+        "client": "DOT",
+        "brand": "SFF Fintech Alliance 2024"
+      },
+      {
+        "date": "2024-11-08",
+        "client": "PLDT",
+        "brand": "PLDT November To Remember"
+      },
+      {
+        "date": "November 23, 0204",
+        "client": "Emerson",
+        "brand": "GFS YEP"
+      },
+      {
+        "date": "November 25, 0204",
+        "client": "Jollibee PH",
+        "brand": "2nd Sem Franchise BU and YET"
+      },
+      {
+        "date": "November 27, 0204",
+        "client": "PLDT",
+        "brand": "PLDT Always On"
+      },
+      {
+        "date": "November 29, 0204",
+        "client": "TNT",
+        "brand": "TNT 5G MAX"
+      },
+      {
+        "date": "November 29, 0204",
+        "client": "KFC",
+        "brand": "KFC 400th Store Opening"
+      },
+      {
+        "date": "November 30, 0204",
+        "client": "Pfizer",
+        "brand": "Pfizer Pforever"
+      }
+    ]
+  },
+  "DEC-2024": {
+    "month": "DEC",
+    "year": "2024",
+    "projects": [
+      {
+        "date": "2024-12-05",
+        "client": "Jollibee PH",
+        "brand": "MO and RBU Support Christmas Party"
+      },
+      {
+        "date": "2024-12-07",
+        "client": "Emerson",
+        "brand": "Emerson YEP"
+      },
+      {
+        "date": "2024-12-12",
+        "client": "GSK",
+        "brand": "2024 Conrad GSK"
+      },
+      {
+        "date": "2024-12-13",
+        "client": "GSK",
+        "brand": "2024 Conrad GSK"
+      },
+      {
+        "date": "2024-12-14",
+        "client": "DDB",
+        "brand": "Smart 5G Max"
+      },
+      {
+        "date": "2024-12-17",
+        "client": "SM",
+        "brand": "SM YEP"
+      }
+    ]
+  },
+  "JAN-2025": {
+    "month": "JAN",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-01-07",
+        "client": "JB PH",
+        "brand": "JB New Year Celebration"
+      },
+      {
+        "date": "2025-01-07",
+        "client": "INLIFE",
+        "brand": null
+      },
+      {
+        "date": "2025-01-21",
+        "client": "Viatris",
+        "brand": "Viatris"
+      },
+      {
+        "date": "2025-01-30",
+        "client": "Inlife",
+        "brand": "Inlife Media Laumch"
+      }
+    ]
+  },
+  "FEB-2025": {
+    "month": "FEB",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-02-07",
+        "client": "Republic Cement",
+        "brand": "Republic Sales Kick Off"
+      },
+      {
+        "date": "2025-02-08",
+        "client": "Metrobank",
+        "brand": "BBS NatCon"
+      },
+      {
+        "date": "2025-02-10",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-12",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-12",
+        "client": "BK Natcon",
+        "brand": null
+      },
+      {
+        "date": "2025-02-13",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-13",
+        "client": "BK Natcon",
+        "brand": null
+      },
+      {
+        "date": "2025-02-13",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon"
+      },
+      {
+        "date": "2025-02-14",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-16",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-18",
+        "client": "Jollibee Ph",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-18",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-19",
+        "client": "Jollibee PH",
+        "brand": "JB PH Natcon"
+      },
+      {
+        "date": "2025-02-19",
+        "client": "Okada Manila",
+        "brand": "OKADA 2025 KICK OFF & SA"
+      },
+      {
+        "date": "2025-02-21",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-21",
+        "client": "Burger King",
+        "brand": "BK Natcon"
+      },
+      {
+        "date": "2025-02-22",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-22",
+        "client": "Metrobank",
+        "brand": "MB FMS"
+      },
+      {
+        "date": "2025-02-23",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-25",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-25",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon 2025"
+      },
+      {
+        "date": "2025-02-26",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon 2025"
+      },
+      {
+        "date": "2025-02-27",
+        "client": "KFC",
+        "brand": "Adie Live at KFC"
+      },
+      {
+        "date": "2025-02-27",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-02-28",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      }
+    ]
+  },
+  "MAR-2025": {
+    "month": "MAR",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-03-02",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2025-03-03",
+        "client": "RR Rehearsal",
+        "brand": "RR"
+      },
+      {
+        "date": "2025-03-04",
+        "client": "RR Rehearsal",
+        "brand": "RR"
+      },
+      {
+        "date": "2025-03-05",
+        "client": "RR Rehearsal",
+        "brand": "RR"
+      },
+      {
+        "date": "2025-03-06",
+        "client": "JFC NA Jollibee",
+        "brand": "JFC NA 2025 JB"
+      },
+      {
+        "date": "2025-03-06",
+        "client": "RR Rehearsal",
+        "brand": "RR"
+      },
+      {
+        "date": "2025-03-07",
+        "client": "HIIP x NESTLE",
+        "brand": "HIIP x NESTLE RAMADAN"
+      },
+      {
+        "date": "2024-03-07",
+        "client": "Metrobank",
+        "brand": "MB CBS"
+      },
+      {
+        "date": "2025-03-07",
+        "client": "RR Rehearsal",
+        "brand": "RR"
+      },
+      {
+        "date": "2025-03-10",
+        "client": "Red Ribbon",
+        "brand": "RR NATCON 2025"
+      },
+      {
+        "date": "2024-03-15",
+        "client": "Metrobank",
+        "brand": "MB IBS"
+      },
+      {
+        "date": "2024-03-22",
+        "client": "Metrobank",
+        "brand": "MB FMS"
+      }
+    ]
+  },
+  "APR-2025": {
+    "month": "APR",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-04-04",
+        "client": "Isuzu",
+        "brand": "Isuzu Media Launch"
+      },
+      {
+        "date": "April 10-13, 2025",
+        "client": "Isuzu Mias",
+        "brand": "Isuzu Mias"
+      },
+      {
+        "date": "2025-04-24",
+        "client": "Filscap",
+        "brand": "Filscap 60th Anniversary"
+      },
+      {
+        "date": "2025-04-25",
+        "client": "Fintech Alliance GMM 2025",
+        "brand": "2025 General Membership Meeting"
+      },
+      {
+        "date": "April 28-29, 2025",
+        "client": "JOLLIBEE PH",
+        "brand": "JB PH FRANCON 2025 - KOREA"
+      }
+    ]
+  },
+  "MAY-2025": {
+    "month": "MAY",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-05-14",
+        "client": "JFC",
+        "brand": "JFC Suppliers' Summit"
+      },
+      {
+        "date": "2025-05-15",
+        "client": "JFC",
+        "brand": "JFC Suppliers' Summit"
+      },
+      {
+        "date": "2025-05-15",
+        "client": "Ayala Land Inc",
+        "brand": "ALI Town Hall"
+      },
+      {
+        "date": "2025-05-17",
+        "client": "KFC",
+        "brand": "Tiktok Live at KFC Philippines"
+      },
+      {
+        "date": "2025-05-20",
+        "client": "PLDT",
+        "brand": "PLDT Home: Alab Ng Puso Roadshow 2025"
+      }
+    ]
+  },
+  "JUN-2025": {
+    "month": "JUN",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-06-16",
+        "client": "PLDT",
+        "brand": "PLDT Home: Alab Ng Puso Roadshow 2025"
+      },
+      {
+        "date": "2025-06-24",
+        "client": "PLDT",
+        "brand": "PLDT Home: Alab Ng Puso Roadshow 2025"
+      },
+      {
+        "date": "2025-06-24",
+        "client": "CDO",
+        "brand": "CDO 50th Anniversary - External"
+      },
+      {
+        "date": "2025-06-25",
+        "client": "CDO",
+        "brand": "CDO 50th Anniversary - Internal"
+      }
+    ]
+  },
+  "JUL-2025": {
+    "month": "JUL",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-07-15",
+        "client": "Ayala Land Inc.",
+        "brand": "ALI Core Values Employee Launch"
+      },
+      {
+        "date": "2025-07-21",
+        "client": "JFC",
+        "brand": "JFC MO MYBU 2025"
+      },
+      {
+        "date": "2025-07-31",
+        "client": "PLDT",
+        "brand": "PLDT NCRE Booth"
+      }
+    ]
+  },
+  "AUG-2025": {
+    "month": "AUG",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-08-01",
+        "client": "PLDT",
+        "brand": "PLDT NCRE Booth"
+      },
+      {
+        "date": "2025-08-11",
+        "client": "JFC",
+        "brand": "JB MM MYBU 2025"
+      },
+      {
+        "date": "2025-08-13",
+        "client": "JFC",
+        "brand": "JB NL MYBU 2025"
+      },
+      {
+        "date": "2025-08-14",
+        "client": "JFC",
+        "brand": "JB SL MYBU 2025"
+      },
+      {
+        "date": "2025-08-15",
+        "client": "JFC",
+        "brand": "JB VM MYBU 2025"
+      },
+      {
+        "date": "2025-08-15",
+        "client": "Emerson",
+        "brand": "Emerson Service Awards 2025"
+      },
+      {
+        "date": "2025-08-18",
+        "client": "JFC",
+        "brand": "JB Franchise Bussiness Update First"
+      },
+      {
+        "date": "2025-08-20",
+        "client": "ASTRA",
+        "brand": "Asia Leaders Town Hall"
+      },
+      {
+        "date": "2025-08-26",
+        "client": "SM Supermalls",
+        "brand": "Leadership and Awards Night"
+      },
+      {
+        "date": "2025-08-27",
+        "client": "KFC",
+        "brand": "KFC Miguel Activation"
+      },
+      {
+        "date": "2025-08-27",
+        "client": "GSK",
+        "brand": "Trelegy"
+      },
+      {
+        "date": "2025-08-30",
+        "client": "JHQ",
+        "brand": "Smart 5G SA"
+      }
+    ]
+  },
+  "SEPT-2025": {
+    "month": "SEPT",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-09-03",
+        "client": "GSK",
+        "brand": "Trelegy Launch"
+      },
+      {
+        "date": "2025-09-26",
+        "client": "Palawan Group of Companies",
+        "brand": "Palawan Leadership Coference 2025"
+      }
+    ]
+  },
+  "OCT-2025": {
+    "month": "OCT",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-10-08",
+        "client": "HOLCIM",
+        "brand": "HOLCIM Maharlika Summit 2025: Welcome Dinner"
+      },
+      {
+        "date": "2025-10-09",
+        "client": "HOLCIM",
+        "brand": "HOLCIM Maharlika Summit 2025: Plenary"
+      },
+      {
+        "date": "2025-10-09",
+        "client": "HOLCIM",
+        "brand": "HOLCIM Maharlika Summit 2025: Awards Night"
+      },
+      {
+        "date": "2025-10-21",
+        "client": "KFC",
+        "brand": "KFC Billboard Ph FMA 2025"
+      },
+      {
+        "date": "October 22-26, 2025",
+        "client": "Smart Communications",
+        "brand": "Smart MPL Season 16"
+      }
+    ]
+  },
+  "NOV-2025": {
+    "month": "NOV",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-11-05",
+        "client": "NOVO NORDISK",
+        "brand": "Wegovy Launch"
+      },
+      {
+        "date": "2025-11-06",
+        "client": "NOVO NORDISK",
+        "brand": "Wegovy Launch"
+      },
+      {
+        "date": "November 10-14, 2025",
+        "client": "Fintech Alliance.Ph",
+        "brand": "Philippine Pavilion SFF 2025"
+      },
+      {
+        "date": "2025-11-18",
+        "client": "PLDT",
+        "brand": "PLDT ACGES"
+      },
+      {
+        "date": "2025-11-26",
+        "client": "BCD",
+        "brand": "GBS MNL YEE 2025"
+      }
+    ]
+  },
+  "DEC-2025": {
+    "month": "DEC",
+    "year": "2025",
+    "projects": [
+      {
+        "date": "2025-12-06",
+        "client": "Emerson",
+        "brand": "Emerson  YEP 2025"
+      },
+      {
+        "date": "2025-12-12",
+        "client": "RCBC",
+        "brand": "RCBC Cashless Payment"
+      },
+      {
+        "date": "2025-12-16",
+        "client": "SM Supermall",
+        "brand": "SM Supermall Year End Party"
+      }
+    ]
+  },
+  "JAN-2026": {
+    "month": "JAN",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-01-06",
+        "client": "INLIFE",
+        "brand": "InLife Agency SKO 2026"
+      },
+      {
+        "date": "2026-01-20",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-01-21",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026"
+      },
+      {
+        "date": "2026-01-21",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-01-21",
+        "client": "Greenwich",
+        "brand": "Greenwich"
+      },
+      {
+        "date": "2026-01-22",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-01-22",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026"
+      },
+      {
+        "date": "2026-01-23",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026"
+      },
+      {
+        "date": "2026-01-26",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026"
+      },
+      {
+        "date": "2026-01-27",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026"
+      },
+      {
+        "date": "2026-01-27",
+        "client": "Mang Inasal",
+        "brand": "MI NatCon 2026 - Transform Booth"
+      },
+      {
+        "date": "2026-01-27",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-01-28",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon"
+      },
+      {
+        "date": "2026-01-28",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-01-29",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon"
+      },
+      {
+        "date": "2026-01-29",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      }
+    ]
+  },
+  "FEB-2026": {
+    "month": "FEB",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-02-03",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-04",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-04",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon"
+      },
+      {
+        "date": "2026-02-05",
+        "client": "Greenwich",
+        "brand": "Greenwich NatCon"
+      },
+      {
+        "date": "2026-02-05",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-06",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-07",
+        "client": "Metrobank",
+        "brand": "BBS Con"
+      },
+      {
+        "date": "2026-02-10",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-11",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-11",
+        "client": "Chowking",
+        "brand": "CK NatCon 2026"
+      },
+      {
+        "date": "2026-02-11",
+        "client": "GSK",
+        "brand": "VX GSK One Vaccine Summit 2026"
+      },
+      {
+        "date": "2026-02-12",
+        "client": "GSK",
+        "brand": "VX GSK One Vaccine Summit 2026"
+      },
+      {
+        "date": "2026-02-13",
+        "client": "GSK",
+        "brand": "VX GSK One Vaccine Summit 2026"
+      },
+      {
+        "date": "2026-02-18",
+        "client": "JGF",
+        "brand": "JGF 20TH ANNIVERSARY"
+      },
+      {
+        "date": "2026-02-18",
+        "client": "Ayalaland Estates",
+        "brand": "Ayalaland Groundbreaking"
+      },
+      {
+        "date": "2026-02-26",
+        "client": "Okada",
+        "brand": "Okada Annual Party"
+      },
+      {
+        "date": "2026-02-13",
+        "client": "RCBC",
+        "brand": "RCBC LRT 1 & 2 Cashless Payment Launch"
+      }
+    ]
+  },
+  "MAR-2026": {
+    "month": "MAR",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-03-05",
+        "client": "PLDT",
+        "brand": "PLDT NatCon"
+      },
+      {
+        "date": "2026-03-05",
+        "client": "Panda Express",
+        "brand": "Panda Express Natcon 2026"
+      },
+      {
+        "date": "2026-03-06",
+        "client": "Panda Express",
+        "brand": "Panda Express Natcon 2026"
+      },
+      {
+        "date": "2026-03-07",
+        "client": "Metrobank",
+        "brand": "2026 FMS Con"
+      },
+      {
+        "date": "2026-03-10",
+        "client": "Panda Express",
+        "brand": "Panda Express Natcon 2026"
+      },
+      {
+        "date": "2026-03-10",
+        "client": "RCBC",
+        "brand": "RCBC Premiium Credit Card Launch"
+      },
+      {
+        "date": "2025-03-14",
+        "client": "Metrobank",
+        "brand": "2026 IBS Con"
+      },
+      {
+        "date": "2026-03-16",
+        "client": "Mang Inasal",
+        "brand": "Mang Inasal Francon 2026"
+      },
+      {
+        "date": "2026-03-17",
+        "client": "JS Unitrade",
+        "brand": "JSU NATCON 2026"
+      },
+      {
+        "date": "2026-03-19",
+        "client": "JFC North America",
+        "brand": "JFC North America Jollibee Natcon"
+      },
+      {
+        "date": "2026-03-23",
+        "client": "Smart",
+        "brand": "Smart NatCon 2026"
+      },
+      {
+        "date": "2026-03-26",
+        "client": "BPI AIA",
+        "brand": "BPI AIA Alpha Awards"
+      },
+      {
+        "date": "2026-03-27",
+        "client": "BPI AIA",
+        "brand": "BPI AIA Alpha Awards"
+      }
+    ]
+  },
+  "APR-2026": {
+    "month": "APR",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-04-10",
+        "client": "KFC",
+        "brand": "Project Golden"
+      }
+    ]
+  },
+  "MAY-2026": {
+    "month": "MAY",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-05-16",
+        "client": "KFC",
+        "brand": "Project Wave (KFC x Sprite Fizz Activation)"
+      },
+      {
+        "date": "2026-05-24",
+        "client": "KFC",
+        "brand": "Project Wave (KFC x Sprite Fizz Activation)"
+      },
+      {
+        "date": "2026-05-27",
+        "client": "Smart Communications, Inc",
+        "brand": "MPL Season 17 & 18"
+      },
+      {
+        "date": "2026-05-28",
+        "client": "Smart Communications, Inc",
+        "brand": "MPL Season 17 & 18"
+      },
+      {
+        "date": "2026-05-29",
+        "client": "Smart Communications, Inc",
+        "brand": "MPL Season 17 & 18"
+      },
+      {
+        "date": "2026-05-30",
+        "client": "Smart Communications, Inc",
+        "brand": "MPL Season 17 & 18"
+      },
+      {
+        "date": "2026-05-30",
+        "client": "KFC",
+        "brand": "Project Wave (KFC x Sprite Fizz Activation)"
+      },
+      {
+        "date": "2026-05-31",
+        "client": "Smart Communications, Inc",
+        "brand": "MPL Season 17 & 18"
+      }
+    ]
+  },
+  "JUN-2026": {
+    "month": "JUN",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-06-15",
+        "client": "SM Supermall",
+        "brand": "Excellence Award"
+      },
+      {
+        "date": "2026-06-26",
+        "client": "RCBC LRT",
+        "brand": "RCBC LRT Launch"
+      }
+    ]
+  },
+  "JUL-2026": {
+    "month": "JUL",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-07-13",
+        "client": "RCBC",
+        "brand": "RCBC LRT Launch"
+      },
+      {
+        "date": "2026-07-13",
+        "client": "KFC",
+        "brand": "KFC DD Project Meteor Landing"
+      },
+      {
+        "date": "2026-07-22",
+        "client": "AIA",
+        "brand": "AIA Culmination Day"
+      },
+      {
+        "date": "2026-07-27",
+        "client": "Manila Tech Summit",
+        "brand": "MTS 2026"
+      },
+      {
+        "date": "2026-07-28",
+        "client": "Asean Tech Summit",
+        "brand": "MTS 2026"
+      },
+      {
+        "date": "2026-07-29",
+        "client": "Asean Tech Summit",
+        "brand": "MTS 2026"
+      }
+    ]
+  },
+  "AUG-2026": {
+    "month": "AUG",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-08-28",
+        "client": "Palawan Group of Companies",
+        "brand": "PGC Leadership Summit 2026"
+      },
+      {
+        "date": "2026-08-29",
+        "client": "Palawan Group of Companies",
+        "brand": "PGC Leadership Summit 2026"
+      }
+    ]
+  },
+  "NOV-2026": {
+    "month": "NOV",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "November - Date to be confirm",
+        "client": "New Hue Media",
+        "brand": "New Hue Media Video Music Awards 2026\n\nTechnical Equipments Only"
+      }
+    ]
+  },
+  "DEC-2026": {
+    "month": "DEC",
+    "year": "2026",
+    "projects": [
+      {
+        "date": "2026-12-02",
+        "client": "Ericsson",
+        "brand": "Ericsson YEP 2026"
+      }
+    ]
+  }
+}

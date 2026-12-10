@@ -1,0 +1,404 @@
+{
+  "JAN": {
+    "month": "JAN",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "SAATCH - PFIZER",
+        "client": "LEADERSHIP MEETING",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "SAATCHI - PFIZER",
+        "client": "ACHIEVERS' AWARDS NIGHT",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "INFLIFE",
+        "client": "INLIFE NATCON",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "SAATCHI - PFIZER",
+        "client": "OPENING PLENARY SESSION",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "SAATCHI - PFIZER",
+        "client": "FELLOWSHIP NIGHT",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "PLDT",
+        "client": "ITS A WRAP POST HOLIDAY EVENT",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "WIN",
+        "client": "WIN KO 2022",
+        "brand": "HYBRID + VIRTUAL"
+      },
+      {
+        "date": "PLDT - SMART",
+        "client": "Take The LEAD - Data Privacy Office",
+        "brand": "Virtual"
+      },
+      {
+        "date": "SMART",
+        "client": "SMART Hallyu Hangouts Cha Eun-Woo",
+        "brand": null
+      }
+    ]
+  },
+  "FEB": {
+    "month": "FEB",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "Galderma",
+        "client": "Galderma Nascon and Awards Night Day 1",
+        "brand": "Virtual"
+      },
+      {
+        "date": "Galderma",
+        "client": "Galderma Nascon Day 2",
+        "brand": "Virtual"
+      },
+      {
+        "date": "JOLLIBEE PH",
+        "client": "NATCON 2022",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "JOLLIBEE PH",
+        "client": "NATCON 2022",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "Smart",
+        "client": "Ben&Ben Meet & Greet",
+        "brand": "Virtual"
+      },
+      {
+        "date": "BURGER KING",
+        "client": "NATCON 2022 AND QSC AWARDS",
+        "brand": "VIRTUAL EVENT"
+      },
+      {
+        "date": "Smart",
+        "client": "GigaPower Every Day",
+        "brand": "AVP"
+      }
+    ]
+  },
+  "MAR": {
+    "month": "MAR",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "WYETH",
+        "client": "SD Summit",
+        "brand": "Virtual"
+      },
+      {
+        "date": "CIGNAL",
+        "client": "Cignal Natcon 2022",
+        "brand": "Hybrid"
+      },
+      {
+        "date": "RECKITT",
+        "client": "Reckitt Awards",
+        "brand": "Virtual"
+      },
+      {
+        "date": "SMART",
+        "client": "Smart Wireless Summit - Power Up 2022",
+        "brand": "Virtual"
+      },
+      {
+        "date": "CHOWKING",
+        "client": "NATCON 2022",
+        "brand": "VIRTUAL"
+      },
+      {
+        "date": "PLDT",
+        "client": "CX Congress",
+        "brand": "Virtual"
+      },
+      {
+        "date": "JFC NA 2022",
+        "client": "NATCON 2022",
+        "brand": "LIVE"
+      },
+      {
+        "date": "LUAP",
+        "client": "2021 PLIC",
+        "brand": "Virtual"
+      },
+      {
+        "date": "LUAP",
+        "client": "2021 PLIC",
+        "brand": "Virtual"
+      },
+      {
+        "date": "GREENWICH",
+        "client": "NATCON 2022",
+        "brand": "Hybrid"
+      },
+      {
+        "date": "VIATRIS",
+        "client": "Natcon",
+        "brand": "Virtual"
+      }
+    ]
+  },
+  "APR": {
+    "month": "APR",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "PLDT",
+        "client": "PLDT Q2 2022 Townhall",
+        "brand": "Virtual"
+      },
+      {
+        "date": "PCPPI",
+        "client": "PCPPI Summit 2022",
+        "brand": "Virtual"
+      },
+      {
+        "date": "PLDT",
+        "client": "Fast Hub",
+        "brand": "Exhibit Set Up (Physical / Technical)"
+      },
+      {
+        "date": "SMIS",
+        "client": "2022 Natcon",
+        "brand": "Hybrid/Virtual"
+      }
+    ]
+  },
+  "MAY": {
+    "month": "MAY",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "PLDT",
+        "client": "LGP Workshop",
+        "brand": "On Ground Set-Up"
+      },
+      {
+        "date": "SMART",
+        "client": "Smart Youtube Next Up",
+        "brand": "Virtual Event"
+      },
+      {
+        "date": "WIN",
+        "client": "WIN PLA 2022",
+        "brand": "Virtual Event / Awards Night"
+      },
+      {
+        "date": "SANOFI",
+        "client": "2021 Sales Awards",
+        "brand": "Virtual Watch Party"
+      },
+      {
+        "date": "PAL",
+        "client": "PAL CARGO AWARDS",
+        "brand": "Live event"
+      },
+      {
+        "date": "Abbott",
+        "client": "Iberet Gamification",
+        "brand": "Game Development"
+      },
+      {
+        "date": "Galderma",
+        "client": "Skin Awareness Month Webinar",
+        "brand": "Webinar"
+      }
+    ]
+  },
+  "JUNE": {
+    "month": "JUNE",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "Smart",
+        "client": "5G Frontliner (Distirbutors Run)",
+        "brand": "Virtual"
+      },
+      {
+        "date": "PCPPI",
+        "client": "PCPPI - ASM RECORDING",
+        "brand": "Recording (Recorded as live)"
+      },
+      {
+        "date": "PLDT",
+        "client": "Fast Hub",
+        "brand": "Exhibit Set Up (Physical / Technical)"
+      }
+    ]
+  },
+  "JULY": {
+    "month": "JULY",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "Jollibee Bounce Forward Awrads",
+        "client": "JB BFA 2021",
+        "brand": "Virtual Event"
+      },
+      {
+        "date": "Smart",
+        "client": "5G Frontliner (KA Run)",
+        "brand": "Virtual"
+      },
+      {
+        "date": "Cignal",
+        "client": "Cignal 13th anniversary",
+        "brand": null
+      },
+      {
+        "date": "JB PH",
+        "client": "JB Leaders' Summit",
+        "brand": "Virtual Event"
+      },
+      {
+        "date": "Maya",
+        "client": "Maya Business Launch",
+        "brand": "On Ground Experience"
+      }
+    ]
+  },
+  "AUG": {
+    "month": "AUG",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "SMART",
+        "client": "Project Brie",
+        "brand": "Hybrid"
+      },
+      {
+        "date": "Emerson",
+        "client": "Emerson 2022 Service Awards",
+        "brand": "F2F"
+      },
+      {
+        "date": "JFC NORTH AMERICA",
+        "client": "JFC STORE OPENING - NEW YORK",
+        "brand": "F2F"
+      }
+    ]
+  },
+  "SEPT": {
+    "month": "SEPT",
+    "year": "2022",
+    "projects": [
+      {
+        "date": null,
+        "client": "Project Sapphire",
+        "brand": "OnGround"
+      },
+      {
+        "date": "SMART",
+        "client": "eBizNovation Tourism Webinar",
+        "brand": "Virtual"
+      }
+    ]
+  },
+  "OCT": {
+    "month": "OCT",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "PLDT SMART",
+        "client": "CX Congress",
+        "brand": "Hybrid"
+      },
+      {
+        "date": "InLife",
+        "client": "InLife Partnership",
+        "brand": "F2F / Hybrid"
+      },
+      {
+        "date": "PLDT",
+        "client": "Quiz Night - Send Off Party",
+        "brand": null
+      }
+    ]
+  },
+  "NOV": {
+    "month": "NOV",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "RCBC",
+        "client": "Singapore FinTech Festival 2022",
+        "brand": "Booth"
+      },
+      {
+        "date": "JFC",
+        "client": "JFC DIGICON",
+        "brand": "Hybrid"
+      }
+    ]
+  },
+  "DEC": {
+    "month": "DEC",
+    "year": "2022",
+    "projects": [
+      {
+        "date": "RCBC",
+        "client": "RCBC Booth Activation",
+        "brand": "Booth Activation"
+      },
+      {
+        "date": "PLDT SMART",
+        "client": "DDB Project Cornerstone",
+        "brand": "F2F"
+      },
+      {
+        "date": "PLDT",
+        "client": "PLDT CX Congress On The Road",
+        "brand": "FACE TO FACE"
+      },
+      {
+        "date": "Emerson",
+        "client": "Emerson Year End Party - COMRES",
+        "brand": "FACE TO FACE"
+      },
+      {
+        "date": "Emerson",
+        "client": "Emerson Year End Party - GFS",
+        "brand": "FACE TO FACE"
+      },
+      {
+        "date": "Emerson",
+        "client": "Emerson Year End Party - ASPG",
+        "brand": "FACE TO FACE"
+      },
+      {
+        "date": "SM",
+        "client": "SM Super Malls 2022 Year-End Party",
+        "brand": "Face to Face"
+      },
+      {
+        "date": "PLDT Home",
+        "client": "PLDT Home Christmas Party",
+        "brand": "Face to Face"
+      },
+      {
+        "date": "Smart",
+        "client": "Ben & Ben Send Off Concert",
+        "brand": "Entrance Arch"
+      },
+      {
+        "date": "AG&P",
+        "client": "AG&P 2022 Year End Party & Recognition Night",
+        "brand": "Hybrid"
+      }
+    ]
+  }
+}

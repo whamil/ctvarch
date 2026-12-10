@@ -1,0 +1,799 @@
+[
+  {
+    "originalSheet": "JAN 2022",
+    "newSheet": "JAN 2023",
+    "month": "JAN",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Conceptualization: Theme & Handle",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "Copy Writer",
+        "Program Scriptwriter (Primary)",
+        "Program Scriptwriter (Secondary)",
+        "Executive Producer ",
+        "Producer  or Project Lead",
+        "Program Coordinator",
+        "Visual Coordinator",
+        "Finance Officer",
+        "Director",
+        "Broadcast Director",
+        "Broadcast Admin",
+        "Broadcast Officer",
+        "Visual Artist",
+        "Spinner",
+        "Voice Over",
+        "Audience/Client Moderator",
+        "Virtual Engagement Operator",
+        "GRAPHICS AND DESIGN",
+        "Logo Design (jpeg)",
+        "Logo Design (animated)",
+        "STD, Teaser, Main Invite (jpeg)",
+        "STD, Teaser, Main Invite (animated)",
+        "Other Collaterals - Advertising Items",
+        "Other Collaterals - Small Items",
+        "Webinar Asset Design",
+        "Event Visual Design",
+        "Presentation Deck Development",
+        "Presentation Deck Enhancement"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44568,
+        44571,
+        44571
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "SAATCH - PFIZER",
+        "PLDT HOME SUMMIT",
+        "PLDT HOME WINNERS' CIRCLE"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "LEADERSHIP MEETING",
+        "",
+        ""
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "FEB 2022",
+    "newSheet": "FEB 2023",
+    "month": "FEB",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Conceptualization: Theme & Handle",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "Copy Writer (Collaterals)",
+        "Program Scriptwriter (Primary)",
+        "Program Scriptwriter (Secondary)",
+        "Executive Producer ",
+        "Producer  or Project Lead",
+        "Program Coordinator",
+        "Visual Coordinator",
+        "Finance Officer",
+        "Director",
+        "Broadcast Director",
+        "Broadcast Admin",
+        "Broadcast Officer",
+        "Broadcast Assistant",
+        "Visual Artist",
+        "Spinner",
+        "Voice Over",
+        "Audience/Client Moderator",
+        "Virtual Engagement Operator",
+        "GRAPHICS AND DESIGN",
+        "Logo Design (jpeg)",
+        "Logo Design (animated)",
+        "STD, Teaser, Main Invite (jpeg)",
+        "STD, Teaser, Main Invite (animated)",
+        "Other Collaterals - Advertising Items",
+        "Other Collaterals - Small Items",
+        "Webinar Asset Design"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44599,
+        44600,
+        44608
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "Galderma",
+        "Galderma",
+        "JOLLIBEE PH"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "Galderma Nascon and Awards Night Day 1",
+        "Galderma Nascon Day 2",
+        "NATCON 2022"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "MAR 2022",
+    "newSheet": "MAR 2023",
+    "month": "MAR",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Conceptualization: Theme & Handle",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "Copy Writer (Collaterals)",
+        "Program Scriptwriter (Primary)",
+        "Program Scriptwriter (Secondary)",
+        "AVP Scriptwriter",
+        "Executive Producer ",
+        "Producer  or Project Lead",
+        "Program Coordinator",
+        "Visual Coordinator",
+        "Finance Officer",
+        "Production Manager",
+        "Director",
+        "Broadcast Director",
+        "Broadcast Admin",
+        "Broadcast Officer",
+        "Broadcast Assistant",
+        "Visual Artist",
+        "Spinner",
+        "Zoom Operator",
+        "Voice Over",
+        "Audience/Client Moderator",
+        "Virtual Engagement Operator",
+        "GRAPHICS AND DESIGN",
+        "Logo Design (jpeg)",
+        "Logo Design (animated)",
+        "STD, Teaser, Main Invite (jpeg)"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44622,
+        44624,
+        44624
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "WYETH",
+        "CIGNAL",
+        "RECKITT"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "SD Summit",
+        "Cignal Natcon 2022",
+        "Reckitt Awards"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "APR 2022",
+    "newSheet": "APR 2023",
+    "month": "APR",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Conceptualization: Theme & Handle",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "Copy Writer (Collaterals)",
+        "Program Scriptwriter (Primary)",
+        "Program Scriptwriter (Secondary)",
+        "AVP Scriptwriter",
+        "Executive Producer ",
+        "Creative Project Lead",
+        "Program Associate / Program Coordinator",
+        "Visual Associate",
+        "CE Developer",
+        "Production Coordinator",
+        "Director",
+        "Broadcast Director",
+        "Broadcast Admin",
+        "Broadcast Officer",
+        "Broadcast Assistant",
+        "Cameran Assistant",
+        "Visual Artist",
+        "Spinner",
+        "Zoom Operator",
+        "Voice Over",
+        "Audience/Client Moderator",
+        "Virtual Engagement Operator",
+        "GRAPHICS AND DESIGN",
+        "Logo Design (jpeg)",
+        "Logo Design (animated)"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44659,
+        44663,
+        44676
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "PLDT",
+        "PCPPI ",
+        "PLDT "
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "PLDT Q2 2022 Townhall",
+        "PCPPI Summit 2022",
+        "Fast Hub"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "MAY 2022",
+    "newSheet": "MAY 2023",
+    "month": "MAY",
+    "year": "2023",
+    "structure": {
+      "headerRows": 8,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        44683,
+        44685,
+        "May 6-7, 2022",
+        44694
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "Pepsico",
+        "PLDT",
+        "SMART",
+        "WIN"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "Pepsico - Benby National Conference 2022",
+        "LGP Workshop",
+        "Smart Youtube Next Up",
+        "WIN PLA 2022"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "JUNE 2022",
+    "newSheet": "JUNE 2023",
+    "month": "JUNE",
+    "year": "2023",
+    "structure": {
+      "headerRows": 8,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        44722,
+        44734,
+        44739,
+        44742
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "PLDT",
+        "Smart",
+        "PCPPI",
+        "PLDT "
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "Lionsgate Play Media Night",
+        "5G Frontliner (Distirbutors Run)",
+        "PCPPI - ASM RECORDING",
+        "Fast Hub"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "JULY 2022",
+    "newSheet": "JULY 2023",
+    "month": "JULY",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44750,
+        44760,
+        44763
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "Jollibee Bounce Forward Awrads",
+        "Smart",
+        "Cignal"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "JB BFA 2021",
+        "5G Frontliner (KA Run)",
+        "Cignal 13th anniversary"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "AUG 2022",
+    "newSheet": "AUG 2023",
+    "month": "AUG",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Theme and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44788,
+        44799,
+        "AUGUST 9-10, 2022"
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "SMART",
+        "Emerson",
+        "JFC NORTH AMERICA"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "Project Brie",
+        "Emerson 2022 Service Awards",
+        "JFC STORE OPENING - NEW YORK"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "SEPT 2022",
+    "newSheet": "SEPT 2023",
+    "month": "SEPT",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Theme and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44821,
+        44833
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "",
+        "SMART"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "Project Sapphire",
+        "eBizNovation Tourism Webinar"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "OCT 2022",
+    "newSheet": "OCT 2023",
+    "month": "OCT",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        44837,
+        44839,
+        44861
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "PLDT SMART",
+        "InLife",
+        "PLDT"
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "CX Congress",
+        "InLife Partnership",
+        "Quiz Night - Send Off Party"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "NOV 2022",
+    "newSheet": "NOV 2023",
+    "month": "NOV",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        "November 2-4, 2022",
+        "Nov 22 - 23, 2022"
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "RCBC",
+        "JFC "
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "Singapore FinTech Festival 2022",
+        "JFC DIGICON"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  },
+  {
+    "originalSheet": "DEC 2022",
+    "newSheet": "DEC 2023",
+    "month": "DEC",
+    "year": "2023",
+    "structure": {
+      "headerRows": 7,
+      "dateRowOffset": 2,
+      "clientRowOffset": 3,
+      "brandRowOffset": 4,
+      "fieldSections": [
+        "Concept, Them and Rationale",
+        "Program Treatment and Execution",
+        "Activation Ideas",
+        "Treatment: Per segment",
+        "Pitch Copy Development",
+        "Pitch Deck Development",
+        "Pitch Design Development",
+        "COPY WRITING",
+        "AVP Script",
+        "Program Script",
+        "Technical Script",
+        "Segment Speech",
+        "Presentation Copy",
+        "Collaterals Copy (long form - 200 words)",
+        "Collaterals Copy (short form - 50 words)",
+        "Digital Copy (up to 200 words)",
+        "GRAPHICS AND DESIGN",
+        "Logo Development",
+        "Key Visual Development",
+        "Storyboard",
+        "Static Collaterals",
+        "Animated Collaterals",
+        "Livestream Assets"
+      ]
+    },
+    "sampleData": {
+      "dateRow": [
+        "DATE OF EVENT",
+        "",
+        "December 5-7, 2023",
+        45267,
+        "December 9 , 2021"
+      ],
+      "clientRow": [
+        "CLIENT / CORPORATE NAME ABBREV",
+        "",
+        "RCBC",
+        "PLDT SMART",
+        "PLDT "
+      ],
+      "brandRow": [
+        "BRAND / PROJECT CODE",
+        "",
+        "RCBC Booth Activation",
+        "DDB Project Cornerstone",
+        "PLDT CX Congress On The Road"
+      ]
+    },
+    "mapping": {
+      "yearShift": 1,
+      "dateAdjustment": "same-day-next-year",
+      "leapYearHandling": "FEB 2023 has 28 days (2022 had 28 days too)"
+    }
+  }
+]
