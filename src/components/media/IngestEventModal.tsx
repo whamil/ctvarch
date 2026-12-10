@@ -246,9 +246,7 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
         savedStreamUrl = uploadResult.streamUrl || savedStreamUrl;
         savedVideoId = uploadResult.id || savedVideoId;
 
-        if (uploadResult.thumbnailUrl) {
-          savedThumbnailUrl = uploadResult.thumbnailUrl;
-        } else if (dataUrl) {
+        if (dataUrl) {
           try {
             const thumbRes = await fetch(`/api/videos/${savedVideoId}/thumbnail`, {
               method: 'POST',
@@ -265,6 +263,8 @@ export default function IngestEventModal({ project, onClose, onSave }: IngestEve
           } catch (err) {
             console.error('Failed to upload thumbnail:', err);
           }
+        } else if (uploadResult.thumbnailUrl) {
+          savedThumbnailUrl = uploadResult.thumbnailUrl;
         }
       }
 
