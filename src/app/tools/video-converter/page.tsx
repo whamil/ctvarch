@@ -170,6 +170,13 @@ export default function VideoConverterPage() {
               <p className="font-body-xs text-body-xs text-on-surface-variant break-all">
                 Output: {task.outputPath}
               </p>
+              <a
+                href={`/api/tools/video-converter/download?taskId=${task.taskId}`}
+                download
+                className="mt-2 inline-block px-4 py-2 bg-primary text-on-primary rounded-DEFAULT font-body-sm text-body-sm hover:opacity-90 transition-opacity"
+              >
+                Download to local drive
+              </a>
             </div>
           )}
         </div>
