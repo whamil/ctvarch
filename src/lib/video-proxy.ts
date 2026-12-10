@@ -2,6 +2,39 @@ import { spawn } from 'child_process';
 import { existsSync } from 'fs';
 import path from 'path';
 
+const FFMPEG_CANDIDATES = [
+  'ffmpeg',
+  '/opt/homebrew/bin/ffmpeg',
+  '/usr/local/bin/ffmpeg',
+  '/usr/bin/ffmpeg',
+];
+
+const FFPROBE_CANDIDATES = [
+  'ffprobe',
+  '/opt/homebrew/bin/ffprobe',
+  '/usr/local/bin/ffprobe',
+  '/usr/bin/ffprobe',
+];
+
+function resolveBin(candidates: string[]): string {
+  for (const c of candidates) {
+    if (c.includes(path.sep)) {
+      if (existsSync(c)) return c;
+    } else {
+      // search PATH
+      const dirs = (process.env.PATH || '').split(path.delimiter);
+      for (const dir of dirs) {
+        const full = path.join(dir, c);
+        if (existsSync(full)) return full;
+      }
+    }
+  }
+  return candidates[0];
+}
+
+export const FFMPEG_BIN = FFMPEG;
+export const FFPROBE_BIN = FFPROBE;
+
 export interface ProxyResult {
   proxyPath: string | null;
   posterPaths: string[];
@@ -9,7 +42,7 @@ export interface ProxyResult {
 
 function runFfmpeg(args: string[]): Promise<boolean> {
   return new Promise((resolve) => {
-    const proc = spawn('ffmpeg', args);
+    const proc = spawn(FFMPEG, args);
     proc.stderr.on('data', () => {});
     proc.on('close', (code) => resolve(code === 0));
     proc.on('error', () => resolve(false));
@@ -18,7 +51,7 @@ function runFfmpeg(args: string[]): Promise<boolean> {
 
 function probeDuration(videoPath: string): Promise<number> {
   return new Promise((resolve) => {
-    const proc = spawn('ffprobe', [
+    const proc = spawn(FFPROBE, [
       '-v', 'error',
       '-show_entries', 'format=duration',
       '-of', 'default=noprint_wrappers=1:nokey=1',

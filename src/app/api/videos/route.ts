@@ -18,7 +18,7 @@ import {
   normalizeYear,
   moveFile,
 } from '@/lib/video-paths';
-import { generateProxyAndPosters } from '@/lib/video-proxy';
+import { generateProxyAndPosters, FFMPEG_BIN } from '@/lib/video-proxy';
 import { isJellyfinEnabled, jellyfinConfig } from '@/lib/jellyfin-config';
 import { uploadToJellyfin, refreshJellyfinLibraryItem, getJellyfinLibraryPath } from '@/lib/jellyfin';
 
@@ -169,7 +169,7 @@ function linkVideoToCalendar(videoId: string): Video | null {
 
 function generateThumbnail(videoPath: string, outputPath: string): Promise<string> {
   return new Promise((resolve, reject) => {
-    const ffmpeg = spawn('ffmpeg', [
+    const ffmpeg = spawn(FFMPEG_BIN, [
       '-ss', '00:00:01',
       '-i', videoPath,
       '-vframes', '1',
