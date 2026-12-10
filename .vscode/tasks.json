@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup: copy .env and install deps",
+      "type": "shell",
+      "command": "node",
+      "args": ["scripts/bootstrap.mjs"],
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
