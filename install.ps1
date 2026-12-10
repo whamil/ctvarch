@@ -55,11 +55,11 @@ services:
     environment:
       POSTGRES_USER: ctv_admin
       POSTGRES_PASSWORD: ${DB_PASSWORD}
-      POSTGRES_DB: ctv_archive
+      POSTGRES_DB: ctvarch_db
     volumes:
       - pg_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ctv_admin -d ctv_archive"]
+      test: ["CMD-SHELL", "pg_isready -U ctv_admin -d ctvarch_db"]
       interval: 5s
       timeout: 5s
       retries: 5
@@ -74,7 +74,7 @@ services:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql://ctv_admin:${DB_PASSWORD}@db:5432/ctv_archive
+      DATABASE_URL: postgresql://ctv_admin:${DB_PASSWORD}@db:5432/ctvarch_db
       NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
       NEXTAUTH_URL: ${APP_URL}
       MEDIA_STORAGE_PATH: /app/storage/media
