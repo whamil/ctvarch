@@ -12,6 +12,7 @@ const FILTER_OPTIONS: Record<string, string[]> = {
   Quality: ['Event', 'Virtual', 'Hybrid', 'F2F', 'Online', 'Webinar', 'Live', 'Activation', 'Booth', 'Recording'],
   Venue: ['SMX Convention Center', 'Convention Center', 'Grand Ballroom', 'Main Stage', 'Outdoor', 'Online'],
   Supplier: ['Beatbox', 'Stage Line', 'GMD PRO'],
+  Client: [],
 };
 
 function getFiltersFromSearchParams(searchParams: URLSearchParams): Record<string, string> {
@@ -25,9 +26,9 @@ function getFiltersFromSearchParams(searchParams: URLSearchParams): Record<strin
   if (!filters.Year) {
     filters.Year = '2026';
   }
-  const date = searchParams.get('date');
-  if (date) {
-    filters.date = date;
+  const clientParam = searchParams.get('client');
+  if (clientParam) {
+    filters.Client = clientParam;
   }
   const dateRangeStart = searchParams.get('dateRangeStart');
   if (dateRangeStart) {

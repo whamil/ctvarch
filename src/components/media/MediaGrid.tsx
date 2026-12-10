@@ -92,6 +92,7 @@ export default function MediaGrid({ filters = {}, searchQuery = '' }: MediaGridP
         if (filters.Quality) url.searchParams.set('quality', filters.Quality);
         if (filters.Venue) url.searchParams.set('venue', filters.Venue);
         if (filters.Supplier) url.searchParams.set('supplier', filters.Supplier);
+        if (filters.Client) url.searchParams.set('client', filters.Client);
         if (searchQuery) url.searchParams.set('client', searchQuery);
         if (filters.date) url.searchParams.set('date', filters.date);
         if (filters.dateRangeStart) url.searchParams.set('dateRangeStart', filters.dateRangeStart);

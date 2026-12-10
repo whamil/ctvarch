@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Icon from '@/components/ui/Icon';
 
-const FILTERS = ['Year', 'Month', 'Quality', 'Venue', 'Supplier'];
+const FILTERS = ['Year', 'Month', 'Quality', 'Venue', 'Supplier', 'Client'];
 
 const OPTIONS: Record<string, string[]> = {
   Year: ['2027', '2026', '2025', '2024', '2023', '2022'],
@@ -12,6 +12,7 @@ const OPTIONS: Record<string, string[]> = {
   Quality: ['Event', 'Virtual', 'Hybrid', 'F2F', 'Online', 'Webinar', 'Live', 'Activation', 'Booth', 'Recording'],
   Venue: ['SMX Convention Center', 'Convention Center', 'Grand Ballroom', 'Main Stage', 'Outdoor', 'Online'],
   Supplier: ['Beatbox', 'Stage Line', 'GMD PRO'],
+  Client: [],
 };
 
 const dropdownVariants = {
