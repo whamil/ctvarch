@@ -18,6 +18,7 @@ import {
   normalizeYear,
   moveFile,
 } from '@/lib/video-paths';
+import { generateProxyAndPosters } from '@/lib/video-proxy';
 import { isJellyfinEnabled, jellyfinConfig } from '@/lib/jellyfin-config';
 import { uploadToJellyfin, refreshJellyfinLibraryItem, getJellyfinLibraryPath } from '@/lib/jellyfin';
 
@@ -338,6 +339,22 @@ export async function POST(request: Request) {
       })
       .catch((err) => {
         console.error('Thumbnail generation failed:', err);
+      });
+
+    // Generate a lightweight web proxy + poster frames at 10/50/90%.
+    generateProxyAndPosters(datedFilePath, datedFolder, path.basename(filename, path.extname(filename)))
+      .then(({ proxyPath, posterPaths }) => {
+        const all = readVideosDb();
+        const target = all.find((v) => v.id === videoRecord.id);
+        if (target) {
+          if (proxyPath) target.proxyPath = proxyPath;
+          if (posterPaths.length) target.posterPaths = posterPaths;
+          target.updatedAt = new Date().toISOString();
+          writeVideosDb(all);
+        }
+      })
+      .catch((err) => {
+        console.error('Proxy/poster generation failed:', err);
       });
 
     // 3. Record the final fields + paths back into the DB.
