@@ -4,7 +4,7 @@ const nextConfig = {
   reactStrictMode: true,
   // Increase body size limit for App Router API route handlers (default 10MB → 100GB)
   serverActions: {
-    bodySizeLimit: '100gb',
+    bodySizeLimit: 100 * 1024 * 1024 * 1024, // ~100GB, effectively no limit
   },
   images: {
     remotePatterns: [
