@@ -191,8 +191,21 @@ export async function POST(
       console.error('Failed to save thumbnail to database:', error);
     }
 
+try {
+      await prisma.auditLog.create({
+        data: {
+          userId: (session.user as any).id,
+          action: 'thumbnail_edited',
+          ipAddress: request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || 'unknown',
+          userAgent: request.headers.get('user-agent') || 'unknown',
+          metadata: { videoId: id },
+        },
+      });
+    } catch (e) {
+      console.error('Failed to write audit log:', e);
+    }
+
     return NextResponse.json({
-      success: true,
       thumbnailPath: finalPath,
       thumbnailUrl: `/api/videos/${id}/thumbnail`,
       ...(dbError ? { warning: dbError } : {}),

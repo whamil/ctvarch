@@ -19,6 +19,7 @@ import {
   moveFile,
 } from '@/lib/video-paths';
 import { generateProxyAndPosters, FFMPEG_BIN } from '@/lib/video-proxy';
+import { prisma } from '@/lib/db';
 import { isJellyfinEnabled, jellyfinConfig } from '@/lib/jellyfin-config';
 import { uploadToJellyfin, refreshJellyfinLibraryItem, getJellyfinLibraryPath } from '@/lib/jellyfin';
 
@@ -411,6 +412,20 @@ export async function POST(request: Request) {
 
     const responseStreamUrl = jellyfinStreamUrl || responseVideo.streamUrl;
     const responseThumbnailUrl = jellyfinDownloadUrl || responseVideo.thumbnailUrl;
+
+try {
+      await prisma.auditLog.create({
+        data: {
+          userId: session.user.id,
+          action: 'video_ingested',
+          ipAddress: request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || 'unknown',
+          userAgent: request.headers.get('user-agent') || 'unknown',
+          metadata: { videoId: videoRecord.id, title: videoRecord.title },
+        },
+      });
+    } catch (e) {
+      console.error('Failed to write audit log:', e);
+    }
 
     return NextResponse.json({
       video: {
