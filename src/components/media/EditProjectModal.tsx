@@ -208,11 +208,13 @@ export default function EditProjectModal({ project, onClose, onSave }: EditProje
       let thumbnailUrl = project.thumbnailUrl || '';
       if (replaceThumbCanvasUrl && targetVideoId) {
         try {
-          const thumbRes = await fetch(`/api/videos/${targetVideoId}/thumbnail`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ dataUrl: replaceThumbCanvasUrl }),
-          });
+const thumbDate = project?.date || new Date().toISOString().slice(0, 10);
+            const thumbFilename = `${client || 'client'}_${project?.venue || 'venue'}_${thumbDate}.jpg`;
+            const thumbRes = await fetch(`/api/videos/${targetVideoId}/thumbnail`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ dataUrl: replaceThumbCanvasUrl, filename: thumbFilename }),
+            });
 
           if (thumbRes.ok) {
             const thumbData = await thumbRes.json();
@@ -339,6 +341,23 @@ export default function EditProjectModal({ project, onClose, onSave }: EditProje
                         className="w-full max-h-64 bg-black rounded"
                         onLoadedMetadata={() => {
                           captureReplaceThumbnail();
+                        }}
+                        onTimeUpdate={() => {
+                          if (replaceThumbVideoRef.current) {
+                            const video = replaceThumbVideoRef.current;
+                            if (video.videoWidth && video.videoHeight) {
+                              const width = 640;
+                              const height = Math.round((video.videoHeight / video.videoWidth) * width);
+                              const canvas = document.createElement('canvas');
+                              canvas.width = width;
+                              canvas.height = height;
+                              const ctx = canvas.getContext('2d');
+                              if (ctx) {
+                                ctx.drawImage(video, 0, 0, width, height);
+                                setReplaceThumbCanvasUrl(canvas.toDataURL('image/jpeg', 0.9));
+                              }
+                            }
+                          }
                         }}
                       />
                     )}
