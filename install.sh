@@ -71,7 +71,7 @@ services:
       retries: 5
 
   app:
-    image: ghcr.io/whamil/ctv-archive:latest
+    image: ghcr.io/whamil/ctvarch:latest
     pull_policy: always
     restart: unless-stopped
     ports:

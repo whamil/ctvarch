@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'standalone',
   reactStrictMode: true,
   // Increase body size limit for App Router API route handlers (default 10MB → 100GB)
   serverActions: {
