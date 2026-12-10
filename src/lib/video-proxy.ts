@@ -32,6 +32,8 @@ function resolveBin(candidates: string[]): string {
   return candidates[0];
 }
 
+const FFMPEG = resolveBin(FFMPEG_CANDIDATES);
+const FFPROBE = resolveBin(FFPROBE_CANDIDATES);
 export const FFMPEG_BIN = FFMPEG;
 export const FFPROBE_BIN = FFPROBE;
 
