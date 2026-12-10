@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { startTranscodeAction, getTranscodeStatus } from './actions';
 
 type TaskStatus = 'pending' | 'processing' | 'completed' | 'failed' | 'not_found';
 
@@ -28,17 +29,11 @@ export default function VideoConverterPage() {
     setLoading(true);
 
     try {
-      const res = await fetch('/api/tools/video-converter', {
-        method: 'POST',
-        body: formData,
-      });
-
-      const data = await res.json();
-      if (!res.ok) {
-        throw new Error(data?.error || 'Failed to start transcoding');
+      const result = await startTranscodeAction(formData);
+      if ('error' in result) {
+        throw new Error(result.error);
       }
-
-      pollTask(data.taskId);
+      pollTask(result.taskId);
     } catch (err) {
       console.error(err);
       setError(err instanceof Error ? err.message : 'Failed to start transcoding');
@@ -53,9 +48,8 @@ export default function VideoConverterPage() {
 
     intervalRef.current = window.setInterval(async () => {
       try {
-        const res = await fetch(`/api/tools/video-converter?taskId=${id}`);
-        const data = await res.json();
-        setTask(data);
+        const data = await getTranscodeStatus(id);
+        setTask(data as TranscodeTask);
 
         if (data.status === 'completed' || data.status === 'failed' || data.status === 'not_found') {
           if (intervalRef.current) clearInterval(intervalRef.current);
